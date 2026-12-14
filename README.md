@@ -19,7 +19,7 @@
 
 ```bash
 $ whoami
-fairooz — CE student operating at the hardware/software boundary
+fairooz · CE student operating at the hardware/software boundary
 
 $ cat focus.txt
 - Embedded firmware: STM32 / ESP32 in C
@@ -28,7 +28,7 @@ $ cat focus.txt
 - Algorithms: pathfinding, clustering, Hough vision, diffing
 
 $ ./circuitlab-edu --run
-interactive 3D electronics laboratory — short project
+interactive 3D electronics laboratory · short project
 ```
 
 <br clear="right">
@@ -52,41 +52,44 @@ interactive 3D electronics laboratory — short project
 
 ## 🚀 Featured work
 
-### 🚀 Featured short project — [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu)
+### 🚀 Featured short project · [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu)
 
-A short project: an interactive 3D electronics laboratory — draggable 3D components, terminal-based wiring,
+A short project: an interactive 3D electronics laboratory · draggable 3D components, terminal-based wiring,
 animated current flow, LED brightness, simulated NFC component identification, 12 guided
 experiments, and RC/RL transient analysis. Circuit simulation via an MNA solver
 (Kirchhoff's laws).
 
 `TypeScript · React Three Fiber · Three.js · MNA solver · NFC hardware abstraction`
 
-### 📡 Signals & sensing — Python
+### 📡 Signals & sensing · Python
 
-- **`falldetect`** — threshold-based fall detection from tri-axial accelerometer signals; two-stage impact + posture algorithm with an evaluation framework and synthetic-signal benchmarks
-- **`imuorient`** — drift-resistant IMU orientation estimation: complementary and Mahony filters benchmarked against ground truth
-- **`stepcount`** — adaptive step detection from accelerometer data: sliding-window threshold with gait generators and one-to-one matching evaluation
+- **`falldetect`** · threshold-based fall detection from tri-axial accelerometer signals; two-stage impact + posture algorithm with an evaluation framework and synthetic-signal benchmarks
+- **`imuorient`** · drift-resistant IMU orientation estimation: complementary and Mahony filters benchmarked against ground truth
+- **`stepcount`** · adaptive step detection from accelerometer data: sliding-window threshold with gait generators and one-to-one matching evaluation
 
 ### 📶 Communications & coding theory
 
-- **`reedesolomon`** — Reed–Solomon error correction over GF(256) with erasure support
-- **`viterbidec`** — Viterbi trellis decoding for HMM sequence estimation and K=7 convolutional codes
-- **`lzcompress`** — LZ77 + canonical Huffman compression codec (DEFLATE-style) with hash-chain matching
+- **`reedesolomon`** · Reed–Solomon error correction over GF(256) with erasure support
+- **`viterbidec`** · Viterbi trellis decoding for HMM sequence estimation and K=7 convolutional codes
+- **`lzcompress`** · LZ77 + canonical Huffman compression codec (DEFLATE-style) with hash-chain matching
 
 ### 🧮 Algorithms & computer vision
 
-- **`astargrid`** — A\* pathfinding on grids with heuristic search and path smoothing
-- **`dbscan`** — DBSCAN density-based clustering accelerated with a balanced k-d tree
-- **`houghlines`** — probabilistic Hough transform for line-segment detection
-- **`myersdiff`** — Myers O(ND) line diff with linear-space refinement and unified-diff output
+- **`astargrid`** · A\* pathfinding on grids with heuristic search and path smoothing
+- **`dbscan`** · DBSCAN density-based clustering accelerated with a balanced k-d tree
+- **`houghlines`** · probabilistic Hough transform for line-segment detection
+- **`myersdiff`** · Myers O(ND) line diff with linear-space refinement and unified-diff output
 
 <sub>Every library above follows the same recipe: <code>src/</code> layout, a <code>tests/</code> suite, CI, and a README with the math kept honest. Source for the library projects is shared on request.</sub>
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jayemabu-spec&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayemabu-spec&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+  <img height="165" src="assets/stats.svg" alt="GitHub stats">
+  <img height="165" src="assets/top-langs.svg" alt="Top languages">
+</p>
+
+<p align="center"><sub>Auto-updated daily by GitHub Actions · <a href="scripts/update_stats.py"><code>scripts/update_stats.py</code></a></sub>
 </p>
 
 ## 🎯 Currently
@@ -99,5 +102,5 @@ experiments, and RC/RL transient analysis. Circuit simulation via an MNA solver
 
 <p align="center">
   <img width="72" alt="Pixel avatar" src="assets/avatar.png"><br>
-  <sub>Pixel avatar &amp; crimson-moon banner generated procedurally with Python + PIL — <a href="make_avatar.py"><code>make_avatar.py</code></a> · <a href="make_crimson_banner.py"><code>make_crimson_banner.py</code></a> · <i>"Hardware thinks in signals. Software makes them useful."</i></sub>
+  <sub>Pixel avatar &amp; crimson-moon banner generated procedurally with Python + PIL · <a href="make_avatar.py"><code>make_avatar.py</code></a> · <a href="make_crimson_banner.py"><code>make_crimson_banner.py</code></a> · <i>"Hardware thinks in signals. Software makes them useful."</i></sub>
 </p>
