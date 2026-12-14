@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jayemabu-spec/CircuitLab-Edu"><img src="https://img.shields.io/badge/🎓_Thesis-CircuitLab--Edu-00E5FF?style=for-the-badge" alt="Thesis project: CircuitLab-Edu"></a>
+  <a href="https://github.com/jayemabu-spec/CircuitLab-Edu"><img src="https://img.shields.io/badge/🚀_Featured-CircuitLab--Edu-00E5FF?style=for-the-badge" alt="Featured project: CircuitLab-Edu"></a>
 </p>
 
 <img align="right" width="168" alt="Cyberpunk pixel-art avatar" src="assets/avatar.png">
@@ -27,8 +27,8 @@ $ cat focus.txt
 - Coding theory: Reed–Solomon, Viterbi decoding, compression
 - Algorithms: pathfinding, clustering, Hough vision, diffing
 
-$ ./thesis --status
-CircuitLab-Edu — interactive 3D electronics laboratory
+$ ./circuitlab-edu --run
+interactive 3D electronics laboratory — short project
 ```
 
 <br clear="right">
@@ -52,9 +52,9 @@ CircuitLab-Edu — interactive 3D electronics laboratory
 
 ## 🚀 Featured work
 
-### 🎓 Bachelor's thesis — [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu)
+### 🚀 Featured short project — [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu)
 
-Interactive 3D electronics laboratory — draggable 3D components, terminal-based wiring,
+A short project: an interactive 3D electronics laboratory — draggable 3D components, terminal-based wiring,
 animated current flow, LED brightness, simulated NFC component identification, 12 guided
 experiments, and RC/RL transient analysis. Circuit simulation via an MNA solver
 (Kirchhoff's laws).
@@ -91,7 +91,7 @@ experiments, and RC/RL transient analysis. Circuit simulation via an MNA solver
 
 ## 🎯 Currently
 
-- 🎓 Finishing the bachelor's thesis: **CircuitLab-Edu**
+- 🌐 Building interactive web/3D engineering tools (Three.js + TypeScript)
 - 🔧 Writing small, tested Python libraries for DSP and embedded-adjacent problems
 - 📟 Porting signal-processing ideas toward real STM32 / ESP32 hardware
 
