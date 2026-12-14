@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Cyberpunk pixel-art banner — synthwave sun over a neon city skyline" width="100%">
+  <img src="assets/banner-crimson.png" alt="Crimson moon rising over a neon Neo-Tokyo pixel-art skyline" width="100%">
 </p>
 
 <h1 align="center">⚡ A J M Fairooz Rubayet</h1>
@@ -99,5 +99,5 @@ experiments, and RC/RL transient analysis. Circuit simulation via an MNA solver
 
 <p align="center">
   <img width="72" alt="Pixel avatar" src="assets/avatar.png"><br>
-  <sub>Pixel avatar &amp; banner generated procedurally with Python + PIL — <a href="make_avatar.py"><code>make_avatar.py</code></a> · <i>"Hardware thinks in signals. Software makes them useful."</i></sub>
+  <sub>Pixel avatar &amp; crimson-moon banner generated procedurally with Python + PIL — <a href="make_avatar.py"><code>make_avatar.py</code></a> · <a href="make_crimson_banner.py"><code>make_crimson_banner.py</code></a> · <i>"Hardware thinks in signals. Software makes them useful."</i></sub>
 </p>
