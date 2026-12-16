@@ -1,279 +1,233 @@
-# Computer Engineering Student
-## Embedded Systems | Electronics | Network Engineering
+﻿<div align="center">
 
-A portfolio of independently buildable engineering projects demonstrating
-hardware‑software integration, embedded firmware, PCB design, and computer
-networking. All projects are locally developed under a shared root directory;
-each stands as its own public GitHub repository.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0f0f,50:0d1f1f,100:132e2e&height=170&section=header&text=JAYEM%20ABU&fontSize=52&fontColor=2DD4BF&fontAlignY=38&desc=%E2%96%B8%20COMPUTER%20ENGINEERING%20%20%2F%2F%20%20EMBEDDED%20SYSTEMS%20%E2%80%A2%20ELECTRONICS%20%E2%80%A2%20NETWORKING&descSize=13&descAlignY=60&descColor=D4A574" width="100%" alt="Jayem Abu - Computer Engineering banner" />
+
+<sub><code>┌──────────────────────────────────────────────────────────────────────────┐</code></sub><br/>
+<sub><code>│&nbsp; BOOT&nbsp;&gt;&nbsp; jayemabu-spec&nbsp;&nbsp;│&nbsp; STATUS:&nbsp; BUILDING&nbsp;&nbsp;│&nbsp; MODE:&nbsp; ENGINEERING &amp; EXPERIMENTATION&nbsp; │</code></sub><br/>
+<sub><code>│&nbsp; FOCUS&nbsp;&gt;&nbsp; embedded firmware · electronics/PCB · networking · digital systems&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│</code></sub><br/>
+<sub><code>└──────────────────────────────────────────────────────────────────────────┘</code></sub>
+
+<br/>
+
+[![Profile](https://img.shields.io/badge/GitHub-jayemabu--spec-0d1f1f?style=flat-square&logo=github&logoColor=2DD4BF&labelColor=0a0f0f)](https://github.com/jayemabu-spec)
+[![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0a0f0f&color=1a3a3a)](https://github.com/jayemabu-spec?tab=repositories)
+[![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0a0f0f&color=1a3a3a)](https://github.com/jayemabu-spec)
+
+</div>
 
 ---
 
-### Engineering Domains
+## `> whoami`
+
+Computer Engineering student building at the boundary of hardware and software. I work on bare-metal firmware, small operating systems, electronics tooling, network analysis, and signal-processing/algorithm implementations — preferring projects that can be built, tested, and explained from first principles.
+
+```text
+identity  : Jayem Abu (jayemabu-spec)
+discipline: Computer Engineering
+workspace : embedded systems · electronics/PCB · networking · digital systems · algorithms
+approach  : implement it -> test it -> document the limits honestly
+```
+
+---
+
+## `> system --focus`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**`[01] Embedded Systems & Firmware`**  
+Bare-metal C/ASM on STM32, RP2040, SAMD21, nRF52840, AVR and ESP32. Preemptive kernels, UART shells, board bring-up, and Linux-side telemetry from `/proc`/`/sys`.
+
+</td>
+<td width="50%" valign="top">
+
+**`[02] Electronics & PCB Design`**  
+KiCad/SKiDL design flows, schematic-to-fab pipelines, circuit simulation, and simulated energy/power monitoring. PCB work is documented as design/simulation unless physically fabricated.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**`[03] Networking & Digital Systems`**  
+Offline PCAP protocol analysis, TCP/UDP/DNS/HTTP parsing, packet filtering, and an educational x86 kernel with interrupts, PIT timer, keyboard IRQ, and a shell.
+
+</td>
+<td width="50%" valign="top">
+
+**`[04] Algorithms & Signal Processing`**  
+Implementations of coding-theory, compression, clustering, pathfinding, diff, and vision primitives — built to understand the mechanics, not just call a library.
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> monitor --stats`
+
+> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-17). Forked repositories: none. No metrics are invented.
+
+<div align="center">
+
+| `METRIC` | `VALUE` | `NOTES` |
+|:---|---:|:---|
+| Public repositories | **34** | public, non-fork |
+| Original (non-fork) | **34** | 0 forks in portfolio |
+| Total stars (original) | **0** | across public original repos |
+| Total forks (original) | **0** | across public original repos |
+| Languages (tracked bytes) | **14** | C, Python, TypeScript, C++, JS, CSS, HTML, Assembly, Makefile, PowerShell, Linker Script, CMake, Shell, Batchfile |
+| Repos with tests detected | **29 / 34** | repository tree inspection (test files/dirs) |
+| Repos with CI workflows | **24 / 34** | `.github/workflows` present |
+
+</div>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jayemabu-spec&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=D4A574&text_color=c9d1d9&ring_color=2DD4BF" alt="GitHub stats for jayemabu-spec" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayemabu-spec&layout=compact&hide_border=true&bg_color=0d1117&title_color=2DD4BF&text_color=c9d1d9&langs_count=8" alt="Top languages for jayemabu-spec" />
+</div>
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=jayemabu-spec&hide_border=true&background=0D1117&ring=2DD4BF&fire=D4A574&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for jayemabu-spec" />
+</div>
+
+<sub>Dynamic cards are provided by third-party GitHub-readme services; counts in the table above are the source-of-truth snapshot calculated from the GitHub API.</sub>
+
+---
+
+## `> ls ./featured --detail`
+
+Selected for engineering depth and breadth (not an exhaustive list). Each entry links to the public repository.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu)
+`TypeScript` `React Three Fiber` `Three.js` `MNA solver`
+
+Interactive 3D electronics laboratory: draggable 3D components, terminal-based wiring, MNA circuit solving (Kirchhoff's laws), animated current flow, transient RC/RL analysis, simulated NFC component identification, and 12 guided experiments. Built as a thesis demo.
+
+`status: public` · `tests: yes` · `CI: yes`
+
+</td>
+<td width="50%" valign="top">
+
+### [PillOS](https://github.com/jayemabu-spec/PillOS)
+`C` `ARM Cortex-M3` `ASM` `bare-metal`
+
+Tiny preemptive OS for the STM32F103 Blue Pill: round-robin kernel, SysTick/PendSV context switching, UART shell (line editing, tab completion, history), LED heartbeat, optional SSD1306 OLED dashboard. No vendor SDK. Part of a 6-port family (STM32F4, RP2040, SAMD21, nRF52840, ATmega328P).
+
+`status: public` · `tests: yes (host)` · `family: 6 boards`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Prompt2PCB](https://github.com/jayemabu-spec/Prompt2PCB)
+`Python` `KiCad` `SKiDL` `FreeRouting` `OpenCode`
+
+Local prompt-to-PCB studio: describes a board in plain English, generates SKiDL/KiCad design files (agent or template engine), then runs a deterministic pipeline (ERC → place → autoroute → DRC → fab package). Scope: 2-layer, low-speed, JLCPCB-friendly boards.
+
+`status: public` · `gates: ERC/DRC`
+
+</td>
+<td width="50%" valign="top">
+
+### [MiniKernel](https://github.com/jayemabu-spec/minikernel-educational-os)
+`C` `NASM` `x86` `QEMU`
+
+Educational Multiboot-1 x86 kernel: VGA 80×25 terminal, PS/2 keyboard (IRQ1), PIT timer (100 Hz), full IDT/ISR stubs, PIC remap, bump allocator, cooperative round-robin demo, and a small shell. CI boots the kernel headless in QEMU.
+
+`status: public` · `tests: yes` · `CI: QEMU boot`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [NetScope](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer)
+`Python` `C++17` `PCAP` `CMake`
+
+Offline network protocol analyzer for PCAP files: Ethernet/IPv4/IPv6/TCP/UDP/ICMP/ARP parsing, DNS/HTTP dissection, Wireshark-style filter expressions, protocol statistics, top talkers, and JSON reports. C++17 `pcapinfo` companion.
+
+`status: public` · `tests: yes` · `CI: yes`
+
+</td>
+<td width="50%" valign="top">
+
+### [viterbidec](https://github.com/jayemabu-spec/viterbidec)
+`Python` `coding theory` `HMM`
+
+Viterbi decoder implementations: HMM sequence decoding and convolutional-code decoding with trellis/path tracing. Focused on readable, test-backed algorithm mechanics rather than opaque library calls.
+
+`status: public` · `tests: yes` · `CI: yes`
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>Embedded Systems & Firmware</b></summary>
+<summary><b><code>[+] more public work (embedded / networking / algorithms / tools)</code></b></summary>
+<br/>
 
-- **Embedded Linux System Monitor** — `/proc` and `/sys` telemetry with a C
-  native probe (`cmonitor`), terminal dashboard, GPIO abstraction (simulated &
-  Raspberry Pi TODO), and systemd service. Python API with auto‑provider selection
-  (Linux vs seeded simulator). *24 tests cover /proc parsers, simulated provider,
-  GPIO behaviours, and CLI output.*
-- **MiniKernel — Educational x86 OS** — Multiboot-1 kernel in NASM assembly,
-  freestanding C subsystems: VGA 80×25 terminal, PS/2 keyboard input via IRQ1,
-  PIT timer at 100 Hz on IRQ0, full IDT with exception/IRQ stubs in assembly,
-  PIC remapping, a bump‑allocator memory demonstration, a command interpreter
-  (`help`, `uptime`, `mem`, `alloc`, `sched`, `…`) and a cooperative round‑robin
-  scheduler demo. Built and headless‑boots in QEMU (serial banner `MiniKernel:
-  boot OK`); CI provides the only proven boot evidence on this host. *19 tests
-  cover static checks, multiboot magic, no‑libc headers, Makefile targets, and
-  ISR coverage.*
-- **SealBox — Authenticated File Encryption** — PBKDF2‑HMAC‑SHA256 key derivation
-  and AES‑256‑GCM in a small versioned binary format whose header is bound as
-  GCM associated data. Wrong passwords and corruption are indistinguishable by
-  design. *15 tests cover round‑trips, wrong‑password rejection, and tamper
-  rejection for ciphertext, nonce, and iteration count.*
-
-<details>
-<summary><b>Electronics & PCB Development</b></summary>
-
-- **WattWatch — Smart Energy Monitor** — Simulated household energy monitoring:
-  voltage/current/power‑factor samples, apparent power `S = Vrms·Irms`, real
-  power `P = S·PF`, trapezoidal energy integration to kWh, SQLite history,
-  rolling z‑score anomaly detection, live dashboard and JSON/CSV APIs (dependency‑free
-  stdlib HTTP server), optional MQTT publishing, and a C++17 sensor‑firmware
-  simulator. *Synthetic data only — no mains hardware is involved or implied.*
-- **EdgeVision — Local Object Detection** — CPU‑first detection with two backends
-  sharing one report format: a classical frame‑difference motion detector that
-  needs no weights, and an ONNX/YOLO backend (YOLOv5/v8 output decoding with
-  NMS, pure NumPy, unit‑tested on synthetic tensors) for pretrained semantic
-  detection with user‑supplied weights. Annotated images, JSON reports, latency
-  statistics (mean/median/p95/FPS), a synthetic demo scene, and optional OpenCV
-  webcam mode. *No GPU required; no model is trained from scratch.*
-
-<details>
-<summary><b>Computer Networks & Communication</b></summary>
-
-- **NetScope — Network Protocol Analyzer** — Offline PCAP analysis with no
-  privileges required: Ethernet (incl. VLAN), IPv4/IPv6, TCP/UDP/ICMP/ARP
-  parsing, DNS and HTTP dissection, a Wireshark‑style filter language (`tcp and
-  port 80`, `net host …`), protocol statistics, top talkers and JSON reports.
-  Ships a synthetic sample capture and a C++17 `pcapinfo` companion built via
-  CMake.
-- **WebAudit — Security Auditor** — HTTP header and server‑config auditing: scores
-  response headers (HSTS, CSP, framing, referrer, permissions, cookies) with
-  severity‑rated, explained findings, and lints nginx/Apache configuration for
-  weak TLS, directory listing, and version disclosure. Works offline against saved
-  headers or config files; live URL checks are opt‑in and header‑only.
-
-<details>
-<summary><b>Software Engineering & Engineering Tools</b></summary>
-
-- **PassGuard — Password Auditor** — Password strength auditing with transparent
-  entropy maths: character‑pool scoring with explicit penalties for common passwords,
-  dictionary words, repeats, sequences and years; HIBP‑style k‑anonymity breach
-  range checks (local corpus or online by prefix only); and a `secrets`‑based
-  generator. No passwords leave the machine unless you pass `--online`.
-- **AuthCore — TOTP/RBAC** — PBKDF2‑HMAC‑SHA256 password hashing (600 k iterations
-  by default, OWASP‑recommended), RFC 4226 HOTP / RFC 6238 TOTP two‑factor codes
-  with `otpauth://` enrollment URIs, expiring sessions, account lockout after
-  repeated failures, and role‑based access control. No dependencies, no database:
-  a library for embedding in larger systems.
-- **File Integrity Monitor (FIM)** — Tamper‑evident directory baselines: SHA‑256
-  manifests of every file (hash, size, mtime), symlink records without following
-  them, content‑change detection that separates real modifications from harmless
-  timestamp touches, and optional HMAC‑SHA256 signing so the baseline itself cannot
-  be quietly rewritten. Zero dependencies, pure stdlib Python.
-- **Sentinel — Log Analyzer** — Security log analysis for auth logs: parses Linux
-  syslog auth lines (SSH failures/successes, sudo commands, user creation, `su`)
-  and JSON log lines into normalised events, then runs deterministic sliding‑window
-  detectors for brute force, credential stuffing, success‑after‑failures, rapid IP
-  changes, and sensitive sudo commands. Text or JSON reports.
-- **CodeAudit — SAST‑lite** — Lightweight SAST‑style scanner for hardcoded secrets
-  and dangerous patterns in Python. 14 regex rules with explicit, reviewable
-  patterns and redacted snippets. JSON reports with severity‑gated exit codes for
-  CI. Placeholder‑looking values (`your‑…`, `example‑…`, `${VAR}`) are not
-  flagged as hardcoded secrets; `# codeaudit: ignore` suppression supported.
-- **FWGuard — Firewall Analyzer** — Firewall rule model, DSL parser, first‑match
-  evaluator, and auditing tool. Detects shadowed, redundant and permissive rules
-  (especially sensitive ports). JSON findings with low/medium severity gating and
-  `--fail-on` exit codes.
-- **DNSentinel — DNS Security Auditor** — DNS zone‑file security auditor: SPF,
-  DMARC, DNSSEC posture, wildcard and TTL checks, plus typosquat detection on
-  domain names. Text and JSON reports. No external DNS resolution required — all
-  analysis is text‑based on zone file contents.
-- **Forensic Timeline Analyzer** — Filesystem snapshot inventorier: records every
-  file's mtime, size, MD5 hash and permissions; builds a sorted timeline
-  (newest first) and flags persistence indicators (startup directory drops,
-  suspicious filename patterns, hidden system files). Human‑readable and JSON
-  output formats.
-
-<details>
-<summary><b>Computer Networks & Communication</b></summary>
-
-- **NetScope — Network Protocol Analyzer** — Offline PCAP analysis with no
-  privileges required: Ethernet (incl. VLAN), IPv4/IPv6, TCP/UDP/ICMP/ARP
-  parsing, DNS and HTTP dissection, Wireshark‑style filter language (`tcp and
-  port 80`, `net host …`), protocol statistics, top talkers and JSON reports.
-  Synthetic sample capture and C++17 `pcapinfo` companion built via CMake.
-- **WebAudit — Security Auditor** — HTTP header and server‑config auditing: scores
-  response headers (HSTS, CSP, framing, referrer, permissions, cookies) with
-  severity‑rated, explained findings, and lints nginx/Apache configs for weak TLS,
-  directory listing, and version disclosure. Offline against saved headers or config
-  files; live URL checks are opt‑in and header‑only.
-
-<details>
-<summary><b>Currently Exploring</b></summary>
-
-- Custom PCB prototyping with KiCad, building on the electronics‑fundamentals
-  experience from WattWatch and the sensor‑interfacing patterns from SealBox.
-- Wireless communication experiments building on the ESP32/C‑3 firmware patterns
-  seen in the Embedded Linux System Monitor and SealBox projects.
-- Computer‑network laboratory work extending the PCAP analysis and HTTP-header
-  linting patterns from NetScope and WebAudit.
-- FPGA development building on the digital‑logic foundations from MiniKernel.
-- Sensor‑based systems integrating the stdlib‑only patterns from FIM and the
-  entropy‑math approach from PassGuard.
+| Area | Repositories |
+|:---|:---|
+| **Embedded / OS** | [PillOS-STM32F4-Discovery](https://github.com/jayemabu-spec/PillOS-STM32F4-Discovery) · [PillOS-Pico-RP2040](https://github.com/jayemabu-spec/PillOS-Pico-RP2040) · [PillOS-SAMD21-Zero](https://github.com/jayemabu-spec/PillOS-SAMD21-Zero) · [PillOS-nRF52840](https://github.com/jayemabu-spec/PillOS-nRF52840) · [PillOS-ATmega328P-Uno](https://github.com/jayemabu-spec/PillOS-ATmega328P-Uno) · [LightOS-ESP32](https://github.com/jayemabu-spec/LightOS-ESP32) · [embedded-linux-system-monitor](https://github.com/jayemabu-spec/embedded-linux-system-monitor) |
+| **Networking** | [netscope-network-protocol-analyzer](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer) |
+| **Digital comms / algorithms** | [reedesolomon](https://github.com/jayemabu-spec/reedesolomon) · [viterbidec](https://github.com/jayemabu-spec/viterbidec) · [lzcompress](https://github.com/jayemabu-spec/lzcompress) · [myersdiff](https://github.com/jayemabu-spec/myersdiff) · [astargrid](https://github.com/jayemabu-spec/astargrid) · [dbscan](https://github.com/jayemabu-spec/dbscan) · [houghlines](https://github.com/jayemabu-spec/houghlines) |
+| **Electronics / tooling** | [Prompt2PCB](https://github.com/jayemabu-spec/Prompt2PCB) · [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu) · [wattwatch-energy-monitor](https://github.com/jayemabu-spec/wattwatch-energy-monitor) · [edgevision-object-detection](https://github.com/jayemabu-spec/edgevision-object-detection) |
+| **Security / systems tools** | [sealbox-file-encryption](https://github.com/jayemabu-spec/sealbox-file-encryption) · [authcore-totp-rbac](https://github.com/jayemabu-spec/authcore-totp-rbac) · [file-integrity-monitor](https://github.com/jayemabu-spec/file-integrity-monitor) · [sentinel-log-analyzer](https://github.com/jayemabu-spec/sentinel-log-analyzer) · [codeaudit-sast-lite](https://github.com/jayemabu-spec/codeaudit-sast-lite) · [fwguard-firewall-analyzer](https://github.com/jayemabu-spec/fwguard-firewall-analyzer) · [dnsentinel-dns-security](https://github.com/jayemabu-spec/dnsentinel-dns-security) · [forensic-timeline-analyzer](https://github.com/jayemabu-spec/forensic-timeline-analyzer) · [passguard-password-auditor](https://github.com/jayemabu-spec/passguard-password-auditor) · [vaultscrub](https://github.com/jayemabu-spec/vaultscrub) |
 
 </details>
 
 ---
 
-### Technical Stack
+## `> cat /proc/stack`
 
-<details>
-<summary>PROGRAMMING</summary>
+> Only technologies evidenced by public repositories or explicitly documented work here.
 
-C, C++17, Python 3.9+, JavaScript, TypeScript
+<div align="center">
 
-</details>
+| `DOMAIN` | `TOOLS / TECHNOLOGIES` |
+|:---|:---|
+| **Languages** | ![C](https://img.shields.io/badge/C-0d1f1f?style=flat-square&logo=c&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/Python-0d1f1f?style=flat-square&logo=python&logoColor=2DD4BF) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1f1f?style=flat-square&logo=typescript&logoColor=2DD4BF) ![C++](https://img.shields.io/badge/C%2B%2B-0d1f1f?style=flat-square&logo=cplusplus&logoColor=2DD4BF) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1f1f?style=flat-square&logo=javascript&logoColor=D4A574) ![Assembly](https://img.shields.io/badge/Assembly-0d1f1f?style=flat-square&logo=assemblyscript&logoColor=D4A574) |
+| **Embedded** | ![STM32](https://img.shields.io/badge/STM32-0d1f1f?style=flat-square&logo=stmicroelectronics&logoColor=2DD4BF) ![RP2040](https://img.shields.io/badge/RP2040-0d1f1f?style=flat-square&logo=raspberrypi&logoColor=2DD4BF) ![ESP32](https://img.shields.io/badge/ESP32-0d1f1f?style=flat-square&logo=espressif&logoColor=2DD4BF) ![nRF52](https://img.shields.io/badge/nRF52840-0d1f1f?style=flat-square&logo=nordicsemiconductor&logoColor=2DD4BF) ![AVR](https://img.shields.io/badge/AVR%20%2F%20SAMD21-0d1f1f?style=flat-square&logo=arduino&logoColor=2DD4BF) ![Bare Metal](https://img.shields.io/badge/Bare--Metal-0d1f1f?style=flat-square&logoColor=D4A574) |
+| **Electronics / PCB** | ![KiCad](https://img.shields.io/badge/KiCad-0d1f1f?style=flat-square&logo=kicad&logoColor=2DD4BF) ![SKiDL](https://img.shields.io/badge/SKiDL-0d1f1f?style=flat-square&logo=python&logoColor=D4A574) ![FreeRouting](https://img.shields.io/badge/FreeRouting-0d1f1f?style=flat-square&logoColor=D4A574) ![Circuit Sim](https://img.shields.io/badge/MNA%20Simulation-0d1f1f?style=flat-square&logoColor=D4A574) |
+| **Networking** | ![PCAP](https://img.shields.io/badge/PCAP-0d1f1f?style=flat-square&logo=wireshark&logoColor=2DD4BF) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1f1f?style=flat-square&logoColor=2DD4BF) ![DNS/HTTP](https://img.shields.io/badge/DNS%20%2F%20HTTP-0d1f1f?style=flat-square&logoColor=D4A574) |
+| **Algorithms** | ![Coding Theory](https://img.shields.io/badge/Coding%20Theory-0d1f1f?style=flat-square&logoColor=2DD4BF) ![Compression](https://img.shields.io/badge/Compression-0d1f1f?style=flat-square&logoColor=2DD4BF) ![Graph/Search](https://img.shields.io/badge/Graph%20%2F%20Search-0d1f1f?style=flat-square&logoColor=D4A574) ![CV Primitives](https://img.shields.io/badge/CV%20Primitives-0d1f1f?style=flat-square&logoColor=D4A574) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-0d1f1f?style=flat-square&logo=git&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/Linux-0d1f1f?style=flat-square&logo=linux&logoColor=2DD4BF) ![QEMU](https://img.shields.io/badge/QEMU-0d1f1f?style=flat-square&logo=qemu&logoColor=2DD4BF) ![CMake](https://img.shields.io/badge/CMake-0d1f1f?style=flat-square&logo=cmake&logoColor=2DD4BF) ![GHA](https://img.shields.io/badge/GitHub%20Actions-0d1f1f?style=flat-square&logo=githubactions&logoColor=2DD4BF) ![pytest](https://img.shields.io/badge/pytest-0d1f1f?style=flat-square&logo=pytest&logoColor=D4A574) |
 
-<details>
-<summary>EMBEDDED</summary>
-
-ESP32, ESP32‑C3, STM32, Arduino, embedded C/C++, bare‑metal firmware,
-Multiboot‑1 kernel development (NAS + freestanding C), QEMU boot testing,
-GPIO abstraction, UART/SPI/I2C simulated interfaces
-
-</details>
-
-<details>
-<summary>ELECTRONICS</summary>
-
-PCB Design (KiCad), schematic capture, sensor interfacing, high‑voltage
-isolation (instrumentation‑amp + isolated ADC front‑end), ADC/CT clamp
-calibration (theory; WattWatch is simulated)
-
-</details>
-
-<details>
-<summary>NETWORKING</summary>
-
-TCP/IP, DNS, HTTP, PCAP offline analysis, Wireshark‑style filter language,
-socket programming, client‑server communication, HTTP header/cookie auditing,
-display‑filter combinators (`and`/`or`/`not`/port/host/net), network
-statistics (top talkers, protocol distribution)
-
-</details>
-
-<details>
-<summary>DIGITAL DESIGN</summary>
-
-VHDL, FPGA, Xilinx Vivado, Basys 3, Multiboot‑1 kernel (NASM + freestanding C),
-PI remapping, IDT with exception/IRQ stubs, cooperative scheduler
-
-</details>
-
-<details>
-<summary>TOOLS</summary>
-
-Git, GitHub, Linux (primary development host), VS Code, CMake, gcc (native &
-cross‑compiler), NASM, QEMU, pytest, Python stdlib only (all projects except
-SealBox which requires `cryptography`)
-
-</details>
+</div>
 
 ---
 
-### Featured Engineering Projects
+## `> tail -f /var/log/exploring.log`
 
-| Project | Description | Tech | Status |
-|---|---|---|---|
-| **[embedded-linux-system-monitor](https://github.com/jayemabu-spec/embedded-linux-system-monitor)** | Embedded Linux system monitor: `/proc`/`/sys` telemetry, C native probe, terminal dashboard, GPIO abstraction (simulated), systemd service. Python API with auto‑provider selection (Linux vs seeded simulator). | C, Python, Makefile, systemd | ✅ Active, 24 tests, CI green |
-| **[minikernel-educational-os](https://github.com/jayemabu-spec/minikernel-educational-os)** | Educational x86 OS kernel: Multiboot‑1 in NASM + freestanding C. VGA terminal, PS/2 keyboard (IRQ1), PIT timer (100 Hz, IRQ0), full IDT with exception/IRQ stubs, bump‑allocator memory demo, cooperative round‑robin scheduler. Built and headless‑boots in QEMU (serial banner `MiniKernel: boot OK`). CI provides the only proven boot evidence. | NASM, C, Makefile, QEMU | ✅ Active, 19 tests, CI green |
-| **[wattwatch-energy-monitor](https://github.com/jayemabu-spec/wattwatch-energy-monitor)** | Smart energy monitoring platform: simulated household energy data, voltage/current/power‑factor calculations, trapezoidal energy integration to kWh, SQLite history, rolling z‑score anomaly detection, live dashboard + JSON/CSV APIs (dependency‑free stdlib HTTP server), optional MQTT publishing, C++17 sensor‑firmware simulator. *Simulated data only — no mains hardware.* | C++17, Python, SQLite, HTTP API | ✅ Active, 27 tests, CI green |
-| **[edgevision-object-detection](https://github.com/jayemabu-spec/edgevision-object-detection)** | Local object detection on CPU: two interchangeable backends sharing one pipeline — a classical frame‑difference motion detector (no weights) and an ONNX/YOLO backend for pretrained semantic detection with user‑supplied weights. Annotated images, JSON reports, latency statistics (mean/median/p95/FPS), synthetic demo scene, optional OpenCV webcam mode. *No GPU required; no model trained from scratch.* | Python, NumPy, Pillow, ONNX Runtime | ✅ Active, 28 tests, CI green |
-| **[sealbox-file-encryption](https://github.com/jayemabu-spec/sealbox-file-encryption)** | Authenticated file encryption with a password: PBKDF2‑HMAC‑SHA256 key derivation and AES‑256‑GCM, in a small versioned binary format whose header is bound as GCM associated data. Wrong passwords and corruption are indistinguishable by design. *Requires `cryptography` package.* | Python, `cryptography`, AES‑256‑GCM, PBKDF2 | ✅ Active, 15 tests, CI green |
-| **[codeaudit-sast-lite](https://github.com/jayemabu-spec/codeaudit-sast-lite)** | Lightweight SAST‑style scanner for hardcoded secrets and dangerous patterns in Python. 14 regex rules with explicit, reviewable patterns and redacted snippets. JSON reports with severity‑gated exit codes for CI. Placeholder‑looking values not flagged; `# codeaudit: ignore` suppression supported. | Python stdlib only | ✅ Active, 15 tests, CI green |
-
-**All 15 projects are publicly hosted on GitHub with MIT licences, Mermaid
-architecture diagrams, build/install docs, usage examples, unit tests, and explicit
-limitations sections.**
+```text
+[active]  deeper RTOS/kernel primitives on ARM Cortex-M
+[active]  digital communications labs (modulation, FEC, channel models)
+[active]  FPGA / digital logic design fundamentals
+[active]  PCB design for real, testable embedded hardware
+[queued]  signal processing on real sensor data (with measured ground truth)
+```
 
 ---
 
-### Embedded Systems & Hardware
+## `> ping jayemabu-spec`
 
-Highlighting my embedded engineering work:
+<div align="center">
 
-- **ESP32 / STM32 firmware** — Developing low‑level firmware for popular
-  microcontroller platforms, focusing on stdlib‑only implementations where
-  possible and hardware‑abstraction layers for future production use.
-- **Custom PCB prototyping** — Using KiCad for schematic capture and board
-  design, building on the electronics‑fundamentals experience from WattWatch
-  and the sensor‑interfacing patterns from SealBox.
-- **Sensor integration** — Implementing SHA‑256 baselines (FIM), entropy‑math
-  estimation (PassGuard), and motion detection (EdgeVision) on embedded‑class
-  hardware without external dependencies.
-- **Communication interfaces** — UART, SPI, I2C software implementations
-  and simulated backends for testing on non‑Linux hosts; GPIO abstraction
-  with NullGPIO and simulated Pi implementations (Elmonitor).
-- **QEMU‑based boot testing** — Headless kernel verification via serial banner
-  (MiniKernel: boot OK) is the authoritative method on this host; CI provides
-  the only proven boot evidence.
+[![GitHub](https://img.shields.io/badge/github.com%2Fjayemabu--spec-0d1f1f?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/jayemabu-spec)
 
----
+<sub><code>built with curiosity · tested where possible · limits documented</code></sub>
 
-### Computer Networking
+</div>
 
-Highlighting my networking work:
-
-- **PCAP offline analysis** — Complete PCAP parsing pipeline: Ethernet (incl.
-  VLAN), IPv4/IPv6, TCP/UDP/ICMP/ARP decoding, DNS and HTTP dissection,
-  Wireshark‑style filter language, protocol statistics, top talkers, JSON
-  reports. No privileges required; tested purely on captured traces.
-- **HTTP header & server‑config auditing** — Scoring response headers (HSTS,
-  CSP, framing, referrer, permissions, cookies) with severity‑rated findings
-  and linting nginx/Apache configs for weak TLS, directory listing, and version
-  disclosure. Works offline against saved headers or config files.
-- **Display‑filter combinators** — `and`/`or`/`not`/port/host/net with
-  parentheses, e.g. `tcp and port 80`, `not arp and host 8.8.8.8`.
-- **Network protocol education** — MiniKernel’s QEMU serial banner provides
-  the only proven boot evidence on this host; NetScope’s PCAP parsing and
-  WebAudit’s header linting demonstrate practical network‑level verification.
-
----
-
-### GitHub Statistics
-
-<center>
-
-[![GitHub Trophy](https://github-profile-trophy.vercel.app/user/jayemabu-spec?repo=Minikernel-Educational-OS&theme=dark&no-frame=true&no-date=true&column=6)](https://github.com/jayemabu-spec?tab=repositories)
-
-[![GitHub Streak](https://streak-indicator.vercel.app/jayemabu-spec?theme=dark&no-frame=true)](https://github.com/jayemabu-spec)
-
-</center>
-
----
-
-### Contact
-
-- **GitHub:** [@jayemabu-spec](https://github.com/jayemabu-spec)
-- **Profile:** [github.com/jayemabu-spec](https://github.com/jayemabu-spec)
-
----
-
-*Generated from a local portfolio of 15 engineering projects. Each project is
-independently buildable, testable, and documented with a README, MIT licence,
-Mermaid architecture diagram, build/install docs, usage examples, unit tests, and
-explicit limitations. Portfolio root README updated with all five original + five
-security projects.*
+<!--
+  README redesigned (Neo-Retro Engineering). 
+  Stats source: GitHub API snapshot 2026-12-17 (public repos only, forks excluded).
+  No fake projects, no invented metrics, no simulated-hardware claims.
+-->
