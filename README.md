@@ -10,6 +10,7 @@
 <br/>
 
 [![Profile](https://img.shields.io/badge/GitHub-jayemabu--spec-0d1f1f?style=flat-square&logo=github&logoColor=2DD4BF&labelColor=0a0f0f)](https://github.com/jayemabu-spec)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jayemabu--spec.github.io-0d1f1f?style=flat-square&logo=googlechrome&logoColor=D4A574&labelColor=0a0f0f)](https://jayemabu-spec.github.io/)
 [![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0a0f0f&color=1a3a3a)](https://github.com/jayemabu-spec?tab=repositories)
 [![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0a0f0f&color=1a3a3a)](https://github.com/jayemabu-spec)
 
@@ -221,6 +222,7 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/github.com%2Fjayemabu--spec-0d1f1f?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/jayemabu-spec)
+[![Portfolio](https://img.shields.io/badge/jayemabu--spec.github.io-0d1f1f?style=for-the-badge&logo=googlechrome&logoColor=D4A574)](https://jayemabu-spec.github.io/)
 
 <sub><code>built with curiosity · tested where possible · limits documented</code></sub>
 
