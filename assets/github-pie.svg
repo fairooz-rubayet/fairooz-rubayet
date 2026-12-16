@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460" role="img" aria-label="Tech-styled radial graph of public GitHub code by language">
+<rect width="460" height="460" fill="#0b1220" />
+<line x1="275.0" y1="329.9" x2="255.0" y2="295.3" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.4"/>
+<line x1="329.9" y1="275.0" x2="295.3" y2="255.0" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.4"/>
+<line x1="350.0" y1="200.0" x2="310.0" y2="200.0" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.4"/>
+<line x1="329.9" y1="125.0" x2="295.3" y2="145.0" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.4"/>
+<line x1="275.0" y1="70.1" x2="255.0" y2="104.7" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.4"/>
+<path d="M 200.0 50.0 A 150 150 0 0 1 102.6 314.1 L 128.6 283.7 A 110 110 0 0 1 200.0 90.0 Z" fill="#06d6a0" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 200.0 50.0 A 150 150 0 0 1 102.6 314.1 L 128.6 283.7 A 110 110 0 0 1 200.0 90.0 Z" fill="none" stroke="#06d6a0" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 102.6 314.1 A 150 150 0 0 1 341.0 251.3 L 303.4 237.6 A 110 110 0 0 1 128.6 283.7 Z" fill="#fbbf24" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 102.6 314.1 A 150 150 0 0 1 341.0 251.3 L 303.4 237.6 A 110 110 0 0 1 128.6 283.7 Z" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 341.0 251.3 A 150 150 0 0 1 325.9 118.5 L 292.3 140.2 A 110 110 0 0 1 303.4 237.6 Z" fill="#ec4899" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 341.0 251.3 A 150 150 0 0 1 325.9 118.5 L 292.3 140.2 A 110 110 0 0 1 303.4 237.6 Z" fill="none" stroke="#ec4899" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 325.9 118.5 A 150 150 0 0 1 303.7 91.6 L 276.0 120.5 A 110 110 0 0 1 292.3 140.2 Z" fill="#a855f7" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 325.9 118.5 A 150 150 0 0 1 303.7 91.6 L 276.0 120.5 A 110 110 0 0 1 292.3 140.2 Z" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 303.7 91.6 A 150 150 0 0 1 276.5 71.0 L 256.1 105.4 A 110 110 0 0 1 276.0 120.5 Z" fill="#f87171" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 303.7 91.6 A 150 150 0 0 1 276.5 71.0 L 256.1 105.4 A 110 110 0 0 1 276.0 120.5 Z" fill="none" stroke="#f87171" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 276.5 71.0 A 150 150 0 0 1 249.0 58.2 L 236.0 96.0 A 110 110 0 0 1 256.1 105.4 Z" fill="#38bdf8" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 276.5 71.0 A 150 150 0 0 1 249.0 58.2 L 236.0 96.0 A 110 110 0 0 1 256.1 105.4 Z" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 249.0 58.2 A 150 150 0 0 1 233.5 53.8 L 224.5 92.8 A 110 110 0 0 1 236.0 96.0 Z" fill="#f87171" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 249.0 58.2 A 150 150 0 0 1 233.5 53.8 L 224.5 92.8 A 110 110 0 0 1 236.0 96.0 Z" fill="none" stroke="#f87171" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 233.5 53.8 A 150 150 0 0 1 224.2 52.0 L 217.7 91.4 A 110 110 0 0 1 224.5 92.8 Z" fill="#14b8a6" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 233.5 53.8 A 150 150 0 0 1 224.2 52.0 L 217.7 91.4 A 110 110 0 0 1 224.5 92.8 Z" fill="none" stroke="#14b8a6" stroke-width="1.5" stroke-opacity="0.3" />
+<path d="M 224.2 52.0 A 150 150 0 0 1 200.0 50.0 L 200.0 90.0 A 110 110 0 0 1 217.7 91.4 Z" fill="#64748b" stroke="#0b1220" stroke-width="0.8" />
+<path d="M 224.2 52.0 A 150 150 0 0 1 200.0 50.0 L 200.0 90.0 A 110 110 0 0 1 217.7 91.4 Z" fill="none" stroke="#64748b" stroke-width="1.5" stroke-opacity="0.3" />
+<circle cx="200" cy="200" r="110" fill="#0b1220"/>
+<text x="200" y="208" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="600" fill="#f87171" text-anchor="middle">1,654,085 B</text>
+<text x="200" y="224" font-size="9" fill="#9ca3af" text-anchor="middle">total code tracked</text>
+<g class="legend" style="display:none;">
+<g class="legend-item"><rect width="14" height="14" fill="#06d6a0" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">C</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">640,991 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">38.8%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#fbbf24" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">Python</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">507,696 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">30.7%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#ec4899" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">TypeScript</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">243,178 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">14.7%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#a855f7" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">C++</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">61,318 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">3.7%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#f87171" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">JavaScript</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">60,038 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">3.6%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#38bdf8" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">CSS</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">53,206 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">3.2%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#f87171" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">HTML</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">28,432 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">1.7%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#14b8a6" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">Assembly</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">16,577 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">1.0%</text></g>
+<g class="legend-item"><rect width="14" height="14" fill="#64748b" rx="3"/><text x="20" y="13" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d1d5db">Other</text><text x="20" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">42,649 B</text><text x="20" y="37" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#9ca3af">2.6%</text></g>
+</g>
+<text x="20" y="440" font-size="9" fill="#64748b" text-anchor="start">generated 17 Dec 2026</text>
+<text x="440" y="440" font-size="9" fill="#64748b" text-anchor="end">↻ refresh live</text>
+</svg>
