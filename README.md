@@ -44,7 +44,7 @@ Bare-metal C/ASM on STM32, RP2040, SAMD21, nRF52840, AVR and ESP32. Preemptive k
 <td width="50%" valign="top">
 
 **`[02] Electronics & PCB Design`**  
-Custom PCB design in KiCad (schematic to layout to assembled hardware), SKiDL design flows, circuit simulation, and power/electronics projects including an ESP32 poultry farm heater controller and a solar battery management system.
+Custom PCB design in KiCad (schematic to layout to assembled hardware), SKiDL design flows, circuit simulation, and power/electronics projects including a poultry farm heater controller (ATtiny85, DHT11, relay control) and a solar battery management system.
 
 </td>
 </tr>
@@ -180,7 +180,7 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 | **Networking** | [netscope-network-protocol-analyzer](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer) |
 | **Digital comms / algorithms** | [reedesolomon](https://github.com/jayemabu-spec/reedesolomon) · [viterbidec](https://github.com/jayemabu-spec/viterbidec) · [lzcompress](https://github.com/jayemabu-spec/lzcompress) · [myersdiff](https://github.com/jayemabu-spec/myersdiff) · [astargrid](https://github.com/jayemabu-spec/astargrid) · [dbscan](https://github.com/jayemabu-spec/dbscan) · [houghlines](https://github.com/jayemabu-spec/houghlines) |
 | **Electronics / tooling** | [Prompt2PCB](https://github.com/jayemabu-spec/Prompt2PCB) · [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu) · [wattwatch-energy-monitor](https://github.com/jayemabu-spec/wattwatch-energy-monitor) · [edgevision-object-detection](https://github.com/jayemabu-spec/edgevision-object-detection) |
-| **Custom PCB hardware** | ESP32 Poultry Farm Heater Controller (custom PCB, KiCad, enclosure-ready build) · Solar Battery Management System (custom PCB, KiCad, 3D/board design) |
+| **Custom PCB hardware** | Poultry Farm Heater Controller (ATtiny85, DHT11, relay-based heater control, KiCad) · Solar Battery Management System (custom PCB, KiCad, 3D/board design) |
 | **Security / systems tools** | [sealbox-file-encryption](https://github.com/jayemabu-spec/sealbox-file-encryption) · [authcore-totp-rbac](https://github.com/jayemabu-spec/authcore-totp-rbac) · [file-integrity-monitor](https://github.com/jayemabu-spec/file-integrity-monitor) · [sentinel-log-analyzer](https://github.com/jayemabu-spec/sentinel-log-analyzer) · [codeaudit-sast-lite](https://github.com/jayemabu-spec/codeaudit-sast-lite) · [fwguard-firewall-analyzer](https://github.com/jayemabu-spec/fwguard-firewall-analyzer) · [dnsentinel-dns-security](https://github.com/jayemabu-spec/dnsentinel-dns-security) · [forensic-timeline-analyzer](https://github.com/jayemabu-spec/forensic-timeline-analyzer) · [passguard-password-auditor](https://github.com/jayemabu-spec/passguard-password-auditor) · [vaultscrub](https://github.com/jayemabu-spec/vaultscrub) |
 
 </details>
