@@ -1,10 +1,10 @@
 ﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0f0f,50:0d1f1f,100:132e2e&height=170&section=header&text=JAYEM%20ABU&fontSize=52&fontColor=2DD4BF&fontAlignY=38&desc=%E2%96%B8%20COMPUTER%20ENGINEERING%20%20%2F%2F%20%20EMBEDDED%20SYSTEMS%20%E2%80%A2%20ELECTRONICS%20%E2%80%A2%20NETWORKING&descSize=13&descAlignY=60&descColor=D4A574" width="100%" alt="Jayem Abu - Computer Engineering banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0f0f,50:0d1f1f,100:132e2e&height=170&section=header&text=FAIROOZ%20RUBAYET&fontSize=46&fontColor=2DD4BF&fontAlignY=38&desc=%E2%96%B8%20A%20J%20M%20FAIROOZ%20RUBAYET%20%20%2F%2F%20%20COMPUTER%20ENGINEERING%20%E2%80%A2%20EMBEDDED%20%E2%80%A2%20PCB%20%E2%80%A2%20NETWORKING&descSize=12&descAlignY=60&descColor=D4A574" width="100%" alt="A J M Fairooz Rubayet - Computer Engineering banner" />
 
 <sub><code>┌──────────────────────────────────────────────────────────────────────────┐</code></sub><br/>
-<sub><code>│&nbsp; BOOT&nbsp;&gt;&nbsp; jayemabu-spec&nbsp;&nbsp;│&nbsp; STATUS:&nbsp; BUILDING&nbsp;&nbsp;│&nbsp; MODE:&nbsp; ENGINEERING &amp; EXPERIMENTATION&nbsp; │</code></sub><br/>
-<sub><code>│&nbsp; FOCUS&nbsp;&gt;&nbsp; embedded firmware · electronics/PCB · networking · digital systems&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│</code></sub><br/>
+<sub><code>│&nbsp; BOOT&nbsp;&gt;&nbsp; fairooz-rubayet&nbsp;│&nbsp; STATUS:&nbsp; BUILDING&nbsp;&nbsp;│&nbsp; MODE:&nbsp; ENGINEERING &amp; EXPERIMENTATION&nbsp; │</code></sub><br/>
+<sub><code>│&nbsp; FOCUS&nbsp;&gt;&nbsp; embedded firmware · custom PCB design · networking · digital systems&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│</code></sub><br/>
 <sub><code>└──────────────────────────────────────────────────────────────────────────┘</code></sub>
 
 <br/>
@@ -20,12 +20,12 @@
 
 ## `> whoami`
 
-Computer Engineering student building at the boundary of hardware and software. I work on bare-metal firmware, small operating systems, electronics tooling, network analysis, and signal-processing/algorithm implementations — preferring projects that can be built, tested, and explained from first principles.
+Computer Engineering student (VILNIUS TECH, Vilnius) building at the boundary of hardware and software. I work on bare-metal firmware, small operating systems, custom PCB design, electronics tooling, network analysis, and signal-processing/algorithm implementations — preferring projects that can be built, tested, and explained from first principles.
 
 ```text
-identity  : Jayem Abu (jayemabu-spec)
+identity  : A J M Fairooz Rubayet (jayemabu-spec)
 discipline: Computer Engineering
-workspace : embedded systems · electronics/PCB · networking · digital systems · algorithms
+workspace : embedded systems · custom PCB design · networking · digital systems · algorithms
 approach  : implement it -> test it -> document the limits honestly
 ```
 
@@ -44,7 +44,7 @@ Bare-metal C/ASM on STM32, RP2040, SAMD21, nRF52840, AVR and ESP32. Preemptive k
 <td width="50%" valign="top">
 
 **`[02] Electronics & PCB Design`**  
-KiCad/SKiDL design flows, schematic-to-fab pipelines, circuit simulation, and simulated energy/power monitoring. PCB work is documented as design/simulation unless physically fabricated.
+Custom PCB design in KiCad (schematic to layout to assembled hardware), SKiDL design flows, circuit simulation, and power/electronics projects including an ESP32 poultry farm heater controller and a solar battery management system.
 
 </td>
 </tr>
@@ -180,6 +180,7 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 | **Networking** | [netscope-network-protocol-analyzer](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer) |
 | **Digital comms / algorithms** | [reedesolomon](https://github.com/jayemabu-spec/reedesolomon) · [viterbidec](https://github.com/jayemabu-spec/viterbidec) · [lzcompress](https://github.com/jayemabu-spec/lzcompress) · [myersdiff](https://github.com/jayemabu-spec/myersdiff) · [astargrid](https://github.com/jayemabu-spec/astargrid) · [dbscan](https://github.com/jayemabu-spec/dbscan) · [houghlines](https://github.com/jayemabu-spec/houghlines) |
 | **Electronics / tooling** | [Prompt2PCB](https://github.com/jayemabu-spec/Prompt2PCB) · [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu) · [wattwatch-energy-monitor](https://github.com/jayemabu-spec/wattwatch-energy-monitor) · [edgevision-object-detection](https://github.com/jayemabu-spec/edgevision-object-detection) |
+| **Custom PCB hardware** | ESP32 Poultry Farm Heater Controller (custom PCB, KiCad, enclosure-ready build) · Solar Battery Management System (custom PCB, KiCad, 3D/board design) |
 | **Security / systems tools** | [sealbox-file-encryption](https://github.com/jayemabu-spec/sealbox-file-encryption) · [authcore-totp-rbac](https://github.com/jayemabu-spec/authcore-totp-rbac) · [file-integrity-monitor](https://github.com/jayemabu-spec/file-integrity-monitor) · [sentinel-log-analyzer](https://github.com/jayemabu-spec/sentinel-log-analyzer) · [codeaudit-sast-lite](https://github.com/jayemabu-spec/codeaudit-sast-lite) · [fwguard-firewall-analyzer](https://github.com/jayemabu-spec/fwguard-firewall-analyzer) · [dnsentinel-dns-security](https://github.com/jayemabu-spec/dnsentinel-dns-security) · [forensic-timeline-analyzer](https://github.com/jayemabu-spec/forensic-timeline-analyzer) · [passguard-password-auditor](https://github.com/jayemabu-spec/passguard-password-auditor) · [vaultscrub](https://github.com/jayemabu-spec/vaultscrub) |
 
 </details>
@@ -196,7 +197,7 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 |:---|:---|
 | **Languages** | ![C](https://img.shields.io/badge/C-0d1f1f?style=flat-square&logo=c&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/Python-0d1f1f?style=flat-square&logo=python&logoColor=2DD4BF) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1f1f?style=flat-square&logo=typescript&logoColor=2DD4BF) ![C++](https://img.shields.io/badge/C%2B%2B-0d1f1f?style=flat-square&logo=cplusplus&logoColor=2DD4BF) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1f1f?style=flat-square&logo=javascript&logoColor=D4A574) ![Assembly](https://img.shields.io/badge/Assembly-0d1f1f?style=flat-square&logo=assemblyscript&logoColor=D4A574) |
 | **Embedded** | ![STM32](https://img.shields.io/badge/STM32-0d1f1f?style=flat-square&logo=stmicroelectronics&logoColor=2DD4BF) ![RP2040](https://img.shields.io/badge/RP2040-0d1f1f?style=flat-square&logo=raspberrypi&logoColor=2DD4BF) ![ESP32](https://img.shields.io/badge/ESP32-0d1f1f?style=flat-square&logo=espressif&logoColor=2DD4BF) ![nRF52](https://img.shields.io/badge/nRF52840-0d1f1f?style=flat-square&logo=nordicsemiconductor&logoColor=2DD4BF) ![AVR](https://img.shields.io/badge/AVR%20%2F%20SAMD21-0d1f1f?style=flat-square&logo=arduino&logoColor=2DD4BF) ![Bare Metal](https://img.shields.io/badge/Bare--Metal-0d1f1f?style=flat-square&logoColor=D4A574) |
-| **Electronics / PCB** | ![KiCad](https://img.shields.io/badge/KiCad-0d1f1f?style=flat-square&logo=kicad&logoColor=2DD4BF) ![SKiDL](https://img.shields.io/badge/SKiDL-0d1f1f?style=flat-square&logo=python&logoColor=D4A574) ![FreeRouting](https://img.shields.io/badge/FreeRouting-0d1f1f?style=flat-square&logoColor=D4A574) ![Circuit Sim](https://img.shields.io/badge/MNA%20Simulation-0d1f1f?style=flat-square&logoColor=D4A574) |
+| **Electronics / PCB** | ![KiCad](https://img.shields.io/badge/KiCad-0d1f1f?style=flat-square&logo=kicad&logoColor=2DD4BF) ![SKiDL](https://img.shields.io/badge/SKiDL-0d1f1f?style=flat-square&logo=python&logoColor=D4A574) ![FreeRouting](https://img.shields.io/badge/FreeRouting-0d1f1f?style=flat-square&logoColor=D4A574) ![Circuit Sim](https://img.shields.io/badge/MNA%20Simulation-0d1f1f?style=flat-square&logoColor=D4A574) ![Custom PCB](https://img.shields.io/badge/Custom%20PCB%20Design-0d1f1f?style=flat-square&logoColor=2DD4BF) |
 | **Networking** | ![PCAP](https://img.shields.io/badge/PCAP-0d1f1f?style=flat-square&logo=wireshark&logoColor=2DD4BF) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1f1f?style=flat-square&logoColor=2DD4BF) ![DNS/HTTP](https://img.shields.io/badge/DNS%20%2F%20HTTP-0d1f1f?style=flat-square&logoColor=D4A574) |
 | **Algorithms** | ![Coding Theory](https://img.shields.io/badge/Coding%20Theory-0d1f1f?style=flat-square&logoColor=2DD4BF) ![Compression](https://img.shields.io/badge/Compression-0d1f1f?style=flat-square&logoColor=2DD4BF) ![Graph/Search](https://img.shields.io/badge/Graph%20%2F%20Search-0d1f1f?style=flat-square&logoColor=D4A574) ![CV Primitives](https://img.shields.io/badge/CV%20Primitives-0d1f1f?style=flat-square&logoColor=D4A574) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-0d1f1f?style=flat-square&logo=git&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/Linux-0d1f1f?style=flat-square&logo=linux&logoColor=2DD4BF) ![QEMU](https://img.shields.io/badge/QEMU-0d1f1f?style=flat-square&logo=qemu&logoColor=2DD4BF) ![CMake](https://img.shields.io/badge/CMake-0d1f1f?style=flat-square&logo=cmake&logoColor=2DD4BF) ![GHA](https://img.shields.io/badge/GitHub%20Actions-0d1f1f?style=flat-square&logo=githubactions&logoColor=2DD4BF) ![pytest](https://img.shields.io/badge/pytest-0d1f1f?style=flat-square&logo=pytest&logoColor=D4A574) |
@@ -211,7 +212,7 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 [active]  deeper RTOS/kernel primitives on ARM Cortex-M
 [active]  digital communications labs (modulation, FEC, channel models)
 [active]  FPGA / digital logic design fundamentals
-[active]  PCB design for real, testable embedded hardware
+[active]  custom PCB design for real, testable embedded hardware
 [queued]  signal processing on real sensor data (with measured ground truth)
 ```
 
