@@ -11,6 +11,7 @@
 
 [![Profile](https://img.shields.io/badge/GitHub-jayemabu--spec-0d1f1f?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/jayemabu-spec)
 [![Portfolio](https://img.shields.io/badge/Portfolio-jayemabu--spec.github.io-0d1f1f?style=flat-square&logo=googlechrome&logoColor=FF8C8C&labelColor=0d0d0d)](https://jayemabu-spec.github.io/)
+[![PillOS](https://img.shields.io/badge/PillOS-ecosystem_hub-0d0d0d?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/jayemabu-spec/PillOS-Hub)
 [![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/jayemabu-spec?tab=repositories)
 [![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/jayemabu-spec)
 
@@ -120,7 +121,7 @@ Interactive 3D electronics laboratory: draggable 3D components, terminal-based w
 
 Tiny preemptive OS for the STM32F103 Blue Pill: round-robin kernel, SysTick/PendSV context switching, UART shell (line editing, tab completion, history), LED heartbeat, optional SSD1306 OLED dashboard. No vendor SDK. Part of a 6-port family (STM32F4, RP2040, SAMD21, nRF52840, ATmega328P).
 
-`status: public` · `tests: yes (host)` · `family: 6 boards`
+`status: public` · `tests: yes (host)` · `family: 6 boards` · [ecosystem hub](https://github.com/jayemabu-spec/PillOS-Hub)
 
 </td>
 </tr>
