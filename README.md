@@ -20,7 +20,7 @@
 
 ## `> whoami`
 
-Computer Engineering student (VILNIUS TECH, Vilnius) building at the boundary of hardware and software. I work on bare-metal firmware, small operating systems, custom PCB design, electronics tooling, network analysis, and signal-processing/algorithm implementations — preferring projects that can be built, tested, and explained from first principles.
+Computer Engineering student (VILNIUS TECH, Vilnius) building at the boundary of hardware and software. I work on bare-metal firmware, small operating systems, custom PCB design, electronics tooling, network analysis, and signal-processing/algorithm implementations, preferring projects that can be built, tested, and explained from first principles.
 
 ```text
 identity  : A J M Fairooz Rubayet (jayemabu-spec)
@@ -58,7 +58,7 @@ Offline PCAP protocol analysis, TCP/UDP/DNS/HTTP parsing, packet filtering, and 
 <td width="50%" valign="top">
 
 **`[04] Algorithms & Signal Processing`**  
-Implementations of coding-theory, compression, clustering, pathfinding, diff, and vision primitives — built to understand the mechanics, not just call a library.
+Implementations of coding-theory, compression, clustering, pathfinding, diff, and vision primitives, built to understand the mechanics, not just call a library.
 
 </td>
 </tr>
