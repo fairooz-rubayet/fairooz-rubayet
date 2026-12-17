@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0f0f,50:0d1f1f,100:132e2e&height=170&section=header&text=FAIROOZ%20RUBAYET&fontSize=46&fontColor=2DD4BF&fontAlignY=38&desc=%E2%96%B8%20A%20J%20M%20FAIROOZ%20RUBAYET%20%20%2F%2F%20%20COMPUTER%20ENGINEERING%20%E2%80%A2%20EMBEDDED%20%E2%80%A2%20PCB%20%E2%80%A2%20NETWORKING&descSize=12&descAlignY=60&descColor=D4A574" width="100%" alt="A J M Fairooz Rubayet - Computer Engineering banner" />
+<img src="assets/github-banner-sam.png" width="100%" alt="A J M Fairooz Rubayet - Computer Engineering cyberpunk banner" />
 
 <sub><code>┌──────────────────────────────────────────────────────────────────────────┐</code></sub><br/>
 <sub><code>│&nbsp; BOOT&nbsp;&gt;&nbsp; fairooz-rubayet&nbsp;│&nbsp; STATUS:&nbsp; BUILDING&nbsp;&nbsp;│&nbsp; MODE:&nbsp; ENGINEERING &amp; EXPERIMENTATION&nbsp; │</code></sub><br/>
@@ -9,10 +9,10 @@
 
 <br/>
 
-[![Profile](https://img.shields.io/badge/GitHub-jayemabu--spec-0d1f1f?style=flat-square&logo=github&logoColor=2DD4BF&labelColor=0a0f0f)](https://github.com/jayemabu-spec)
-[![Portfolio](https://img.shields.io/badge/Portfolio-jayemabu--spec.github.io-0d1f1f?style=flat-square&logo=googlechrome&logoColor=D4A574&labelColor=0a0f0f)](https://jayemabu-spec.github.io/)
-[![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0a0f0f&color=1a3a3a)](https://github.com/jayemabu-spec?tab=repositories)
-[![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0a0f0f&color=1a3a3a)](https://github.com/jayemabu-spec)
+[![Profile](https://img.shields.io/badge/GitHub-jayemabu--spec-0d1f1f?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/jayemabu-spec)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jayemabu--spec.github.io-0d1f1f?style=flat-square&logo=googlechrome&logoColor=FF8C8C&labelColor=0d0d0d)](https://jayemabu-spec.github.io/)
+[![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/jayemabu-spec?tab=repositories)
+[![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/jayemabu-spec)
 
 </div>
 
@@ -85,12 +85,12 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jayemabu-spec&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2DD4BF&icon_color=D4A574&text_color=c9d1d9&ring_color=2DD4BF" alt="GitHub stats for jayemabu-spec" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayemabu-spec&layout=compact&hide_border=true&bg_color=0d1117&title_color=2DD4BF&text_color=c9d1d9&langs_count=8" alt="Top languages for jayemabu-spec" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jayemabu-spec&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946" alt="GitHub stats for jayemabu-spec" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayemabu-spec&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8" alt="Top languages for jayemabu-spec" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=jayemabu-spec&hide_border=true&background=0D1117&ring=2DD4BF&fire=D4A574&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for jayemabu-spec" />
+  <img height="165" src="https://streak-stats.demolab.com?user=jayemabu-spec&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for jayemabu-spec" />
 </div>
 
 <sub>Dynamic cards are provided by third-party GitHub-readme services; counts in the table above are the source-of-truth snapshot calculated from the GitHub API.</sub>
@@ -195,12 +195,12 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 
 | `DOMAIN` | `TOOLS / TECHNOLOGIES` |
 |:---|:---|
-| **Languages** | ![C](https://img.shields.io/badge/C-0d1f1f?style=flat-square&logo=c&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/Python-0d1f1f?style=flat-square&logo=python&logoColor=2DD4BF) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1f1f?style=flat-square&logo=typescript&logoColor=2DD4BF) ![C++](https://img.shields.io/badge/C%2B%2B-0d1f1f?style=flat-square&logo=cplusplus&logoColor=2DD4BF) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1f1f?style=flat-square&logo=javascript&logoColor=D4A574) ![Assembly](https://img.shields.io/badge/Assembly-0d1f1f?style=flat-square&logo=assemblyscript&logoColor=D4A574) |
-| **Embedded** | ![STM32](https://img.shields.io/badge/STM32-0d1f1f?style=flat-square&logo=stmicroelectronics&logoColor=2DD4BF) ![RP2040](https://img.shields.io/badge/RP2040-0d1f1f?style=flat-square&logo=raspberrypi&logoColor=2DD4BF) ![ESP32](https://img.shields.io/badge/ESP32-0d1f1f?style=flat-square&logo=espressif&logoColor=2DD4BF) ![nRF52](https://img.shields.io/badge/nRF52840-0d1f1f?style=flat-square&logo=nordicsemiconductor&logoColor=2DD4BF) ![AVR](https://img.shields.io/badge/AVR%20%2F%20SAMD21-0d1f1f?style=flat-square&logo=arduino&logoColor=2DD4BF) ![Bare Metal](https://img.shields.io/badge/Bare--Metal-0d1f1f?style=flat-square&logoColor=D4A574) |
-| **Electronics / PCB** | ![KiCad](https://img.shields.io/badge/KiCad-0d1f1f?style=flat-square&logo=kicad&logoColor=2DD4BF) ![SKiDL](https://img.shields.io/badge/SKiDL-0d1f1f?style=flat-square&logo=python&logoColor=D4A574) ![FreeRouting](https://img.shields.io/badge/FreeRouting-0d1f1f?style=flat-square&logoColor=D4A574) ![Circuit Sim](https://img.shields.io/badge/MNA%20Simulation-0d1f1f?style=flat-square&logoColor=D4A574) ![Custom PCB](https://img.shields.io/badge/Custom%20PCB%20Design-0d1f1f?style=flat-square&logoColor=2DD4BF) |
-| **Networking** | ![PCAP](https://img.shields.io/badge/PCAP-0d1f1f?style=flat-square&logo=wireshark&logoColor=2DD4BF) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1f1f?style=flat-square&logoColor=2DD4BF) ![DNS/HTTP](https://img.shields.io/badge/DNS%20%2F%20HTTP-0d1f1f?style=flat-square&logoColor=D4A574) |
-| **Algorithms** | ![Coding Theory](https://img.shields.io/badge/Coding%20Theory-0d1f1f?style=flat-square&logoColor=2DD4BF) ![Compression](https://img.shields.io/badge/Compression-0d1f1f?style=flat-square&logoColor=2DD4BF) ![Graph/Search](https://img.shields.io/badge/Graph%20%2F%20Search-0d1f1f?style=flat-square&logoColor=D4A574) ![CV Primitives](https://img.shields.io/badge/CV%20Primitives-0d1f1f?style=flat-square&logoColor=D4A574) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-0d1f1f?style=flat-square&logo=git&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/Linux-0d1f1f?style=flat-square&logo=linux&logoColor=2DD4BF) ![QEMU](https://img.shields.io/badge/QEMU-0d1f1f?style=flat-square&logo=qemu&logoColor=2DD4BF) ![CMake](https://img.shields.io/badge/CMake-0d1f1f?style=flat-square&logo=cmake&logoColor=2DD4BF) ![GHA](https://img.shields.io/badge/GitHub%20Actions-0d1f1f?style=flat-square&logo=githubactions&logoColor=2DD4BF) ![pytest](https://img.shields.io/badge/pytest-0d1f1f?style=flat-square&logo=pytest&logoColor=D4A574) |
+| **Languages** | ![C](https://img.shields.io/badge/C-0d1f1f?style=flat-square&logo=c&logoColor=E63946) ![Python](https://img.shields.io/badge/Python-0d1f1f?style=flat-square&logo=python&logoColor=E63946) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1f1f?style=flat-square&logo=typescript&logoColor=E63946) ![C++](https://img.shields.io/badge/C%2B%2B-0d1f1f?style=flat-square&logo=cplusplus&logoColor=E63946) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1f1f?style=flat-square&logo=javascript&logoColor=FF8C8C) ![Assembly](https://img.shields.io/badge/Assembly-0d1f1f?style=flat-square&logo=assemblyscript&logoColor=FF8C8C) |
+| **Embedded** | ![STM32](https://img.shields.io/badge/STM32-0d1f1f?style=flat-square&logo=stmicroelectronics&logoColor=E63946) ![RP2040](https://img.shields.io/badge/RP2040-0d1f1f?style=flat-square&logo=raspberrypi&logoColor=E63946) ![ESP32](https://img.shields.io/badge/ESP32-0d1f1f?style=flat-square&logo=espressif&logoColor=E63946) ![nRF52](https://img.shields.io/badge/nRF52840-0d1f1f?style=flat-square&logo=nordicsemiconductor&logoColor=E63946) ![AVR](https://img.shields.io/badge/AVR%20%2F%20SAMD21-0d1f1f?style=flat-square&logo=arduino&logoColor=E63946) ![Bare Metal](https://img.shields.io/badge/Bare--Metal-0d1f1f?style=flat-square&logoColor=FF8C8C) |
+| **Electronics / PCB** | ![KiCad](https://img.shields.io/badge/KiCad-0d1f1f?style=flat-square&logo=kicad&logoColor=E63946) ![SKiDL](https://img.shields.io/badge/SKiDL-0d1f1f?style=flat-square&logo=python&logoColor=FF8C8C) ![FreeRouting](https://img.shields.io/badge/FreeRouting-0d1f1f?style=flat-square&logoColor=FF8C8C) ![Circuit Sim](https://img.shields.io/badge/MNA%20Simulation-0d1f1f?style=flat-square&logoColor=FF8C8C) ![Custom PCB](https://img.shields.io/badge/Custom%20PCB%20Design-0d1f1f?style=flat-square&logoColor=E63946) |
+| **Networking** | ![PCAP](https://img.shields.io/badge/PCAP-0d1f1f?style=flat-square&logo=wireshark&logoColor=E63946) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0d1f1f?style=flat-square&logoColor=E63946) ![DNS/HTTP](https://img.shields.io/badge/DNS%20%2F%20HTTP-0d1f1f?style=flat-square&logoColor=FF8C8C) |
+| **Algorithms** | ![Coding Theory](https://img.shields.io/badge/Coding%20Theory-0d1f1f?style=flat-square&logoColor=E63946) ![Compression](https://img.shields.io/badge/Compression-0d1f1f?style=flat-square&logoColor=E63946) ![Graph/Search](https://img.shields.io/badge/Graph%20%2F%20Search-0d1f1f?style=flat-square&logoColor=FF8C8C) ![CV Primitives](https://img.shields.io/badge/CV%20Primitives-0d1f1f?style=flat-square&logoColor=FF8C8C) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-0d1f1f?style=flat-square&logo=git&logoColor=E63946) ![Linux](https://img.shields.io/badge/Linux-0d1f1f?style=flat-square&logo=linux&logoColor=E63946) ![QEMU](https://img.shields.io/badge/QEMU-0d1f1f?style=flat-square&logo=qemu&logoColor=E63946) ![CMake](https://img.shields.io/badge/CMake-0d1f1f?style=flat-square&logo=cmake&logoColor=E63946) ![GHA](https://img.shields.io/badge/GitHub%20Actions-0d1f1f?style=flat-square&logo=githubactions&logoColor=E63946) ![pytest](https://img.shields.io/badge/pytest-0d1f1f?style=flat-square&logo=pytest&logoColor=FF8C8C) |
 
 </div>
 
@@ -222,8 +222,8 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/github.com%2Fjayemabu--spec-0d1f1f?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/jayemabu-spec)
-[![Portfolio](https://img.shields.io/badge/jayemabu--spec.github.io-0d1f1f?style=for-the-badge&logo=googlechrome&logoColor=D4A574)](https://jayemabu-spec.github.io/)
+[![GitHub](https://img.shields.io/badge/github.com%2Fjayemabu--spec-0d1f1f?style=for-the-badge&logo=github&logoColor=E63946)](https://github.com/jayemabu-spec)
+[![Portfolio](https://img.shields.io/badge/jayemabu--spec.github.io-0d1f1f?style=for-the-badge&logo=googlechrome&logoColor=FF8C8C)](https://jayemabu-spec.github.io/)
 
 <sub><code>built with curiosity · tested where possible · limits documented</code></sub>
 
