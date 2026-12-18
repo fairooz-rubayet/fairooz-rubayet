@@ -14,7 +14,7 @@ from datetime import date
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-USER = os.environ.get("GH_USER", "jayemabu-spec")
+USER = os.environ.get("GH_USER", "fairooz-rubayet")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com"
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,7 +31,7 @@ FALLBACK_COLORS = ["#22d3ee", "#ff2a95", "#ffd166", "#a78bfa", "#34d399", "#fb92
 def api(path, method="GET", payload=None, accept="application/vnd.github+json"):
     data = json.dumps(payload).encode() if payload is not None else None
     headers = {"Accept": accept, "X-GitHub-Api-Version": "2022-11-28",
-               "User-Agent": "jayemabu-spec-stats"}
+               "User-Agent": "fairooz-rubayet-stats"}
     if TOKEN:
         headers["Authorization"] = "Bearer " + TOKEN
     req = urllib.request.Request(API + path, data=data, headers=headers, method=method)

@@ -27,7 +27,7 @@ jobs:
       - name: Regenerate stats cards
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USER: jayemabu-spec
+          GH_USER: fairooz-rubayet
         run: python scripts/update_stats.py
 
       - name: Commit updated cards

@@ -9,11 +9,11 @@
 
 <br/>
 
-[![Profile](https://img.shields.io/badge/GitHub-jayemabu--spec-0d1f1f?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/jayemabu-spec)
-[![Portfolio](https://img.shields.io/badge/Portfolio-jayemabu--spec.github.io-0d1f1f?style=flat-square&logo=googlechrome&logoColor=FF8C8C&labelColor=0d0d0d)](https://jayemabu-spec.github.io/)
-[![PillOS](https://img.shields.io/badge/PillOS-ecosystem_hub-0d0d0d?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/jayemabu-spec/PillOS-Hub)
-[![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/jayemabu-spec?tab=repositories)
-[![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/jayemabu-spec)
+[![Profile](https://img.shields.io/badge/GitHub-fairooz--rubayet-0d1f1f?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/fairooz-rubayet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-fairooz--rubayet.github.io-0d1f1f?style=flat-square&logo=googlechrome&logoColor=FF8C8C&labelColor=0d0d0d)](https://fairooz-rubayet.github.io/)
+[![PillOS](https://img.shields.io/badge/PillOS-ecosystem_hub-0d0d0d?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/fairooz-rubayet/PillOS-Hub)
+[![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/fairooz-rubayet?tab=repositories)
+[![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/fairooz-rubayet)
 
 </div>
 
@@ -24,7 +24,7 @@
 Computer Engineering student (VILNIUS TECH, Vilnius) building at the boundary of hardware and software. I work on bare-metal firmware, small operating systems, custom PCB design, electronics tooling, network analysis, and signal-processing/algorithm implementations, preferring projects that can be built, tested, and explained from first principles.
 
 ```text
-identity  : A J M Fairooz Rubayet (jayemabu-spec)
+identity  : A J M Fairooz Rubayet (fairooz-rubayet)
 discipline: Computer Engineering
 workspace : embedded systems · custom PCB design · networking · digital systems · algorithms
 approach  : implement it -> test it -> document the limits honestly
@@ -86,12 +86,12 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jayemabu-spec&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946" alt="GitHub stats for jayemabu-spec" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayemabu-spec&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8" alt="Top languages for jayemabu-spec" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairooz-rubayet&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946" alt="GitHub stats for fairooz-rubayet" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairooz-rubayet&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8" alt="Top languages for fairooz-rubayet" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=jayemabu-spec&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for jayemabu-spec" />
+  <img height="165" src="https://streak-stats.demolab.com?user=fairooz-rubayet&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for fairooz-rubayet" />
 </div>
 
 <sub>Dynamic cards are provided by third-party GitHub-readme services; counts in the table above are the source-of-truth snapshot calculated from the GitHub API.</sub>
@@ -106,7 +106,7 @@ Selected for engineering depth and breadth (not an exhaustive list). Each entry 
 <tr>
 <td width="50%" valign="top">
 
-### [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu)
+### [CircuitLab-Edu](https://github.com/fairooz-rubayet/CircuitLab-Edu)
 `TypeScript` `React Three Fiber` `Three.js` `MNA solver`
 
 Interactive 3D electronics laboratory: draggable 3D components, terminal-based wiring, MNA circuit solving (Kirchhoff's laws), animated current flow, transient RC/RL analysis, simulated NFC component identification, and 12 guided experiments. Built as a thesis demo.
@@ -116,19 +116,19 @@ Interactive 3D electronics laboratory: draggable 3D components, terminal-based w
 </td>
 <td width="50%" valign="top">
 
-### [PillOS](https://github.com/jayemabu-spec/PillOS)
+### [PillOS](https://github.com/fairooz-rubayet/PillOS)
 `C` `ARM Cortex-M3` `ASM` `bare-metal`
 
 Tiny preemptive OS for the STM32F103 Blue Pill: round-robin kernel, SysTick/PendSV context switching, UART shell (line editing, tab completion, history), LED heartbeat, optional SSD1306 OLED dashboard. No vendor SDK. Part of a 6-port family (STM32F4, RP2040, SAMD21, nRF52840, ATmega328P).
 
-`status: public` · `tests: yes (host)` · `family: 6 boards` · [ecosystem hub](https://github.com/jayemabu-spec/PillOS-Hub)
+`status: public` · `tests: yes (host)` · `family: 6 boards` · [ecosystem hub](https://github.com/fairooz-rubayet/PillOS-Hub)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Prompt2PCB](https://github.com/jayemabu-spec/Prompt2PCB)
+### [Prompt2PCB](https://github.com/fairooz-rubayet/Prompt2PCB)
 `Python` `KiCad` `SKiDL` `FreeRouting` `OpenCode`
 
 Local prompt-to-PCB studio: describes a board in plain English, generates SKiDL/KiCad design files (agent or template engine), then runs a deterministic pipeline (ERC → place → autoroute → DRC → fab package). Scope: 2-layer, low-speed, JLCPCB-friendly boards.
@@ -138,7 +138,7 @@ Local prompt-to-PCB studio: describes a board in plain English, generates SKiDL/
 </td>
 <td width="50%" valign="top">
 
-### [MiniKernel](https://github.com/jayemabu-spec/minikernel-educational-os)
+### [MiniKernel](https://github.com/fairooz-rubayet/minikernel-educational-os)
 `C` `NASM` `x86` `QEMU`
 
 Educational Multiboot-1 x86 kernel: VGA 80×25 terminal, PS/2 keyboard (IRQ1), PIT timer (100 Hz), full IDT/ISR stubs, PIC remap, bump allocator, cooperative round-robin demo, and a small shell. CI boots the kernel headless in QEMU.
@@ -150,7 +150,7 @@ Educational Multiboot-1 x86 kernel: VGA 80×25 terminal, PS/2 keyboard (IRQ1), P
 <tr>
 <td width="50%" valign="top">
 
-### [NetScope](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer)
+### [NetScope](https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer)
 `Python` `C++17` `PCAP` `CMake`
 
 Offline network protocol analyzer for PCAP files: Ethernet/IPv4/IPv6/TCP/UDP/ICMP/ARP parsing, DNS/HTTP dissection, Wireshark-style filter expressions, protocol statistics, top talkers, and JSON reports. C++17 `pcapinfo` companion.
@@ -160,7 +160,7 @@ Offline network protocol analyzer for PCAP files: Ethernet/IPv4/IPv6/TCP/UDP/ICM
 </td>
 <td width="50%" valign="top">
 
-### [viterbidec](https://github.com/jayemabu-spec/viterbidec)
+### [viterbidec](https://github.com/fairooz-rubayet/viterbidec)
 `Python` `coding theory` `HMM`
 
 Viterbi decoder implementations: HMM sequence decoding and convolutional-code decoding with trellis/path tracing. Focused on readable, test-backed algorithm mechanics rather than opaque library calls.
@@ -177,12 +177,12 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 
 | Area | Repositories |
 |:---|:---|
-| **Embedded / OS** | [PillOS-STM32F4-Discovery](https://github.com/jayemabu-spec/PillOS-STM32F4-Discovery) · [PillOS-Pico-RP2040](https://github.com/jayemabu-spec/PillOS-Pico-RP2040) · [PillOS-SAMD21-Zero](https://github.com/jayemabu-spec/PillOS-SAMD21-Zero) · [PillOS-nRF52840](https://github.com/jayemabu-spec/PillOS-nRF52840) · [PillOS-ATmega328P-Uno](https://github.com/jayemabu-spec/PillOS-ATmega328P-Uno) · [LightOS-ESP32](https://github.com/jayemabu-spec/LightOS-ESP32) · [embedded-linux-system-monitor](https://github.com/jayemabu-spec/embedded-linux-system-monitor) |
-| **Networking** | [netscope-network-protocol-analyzer](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer) |
-| **Digital comms / algorithms** | [reedesolomon](https://github.com/jayemabu-spec/reedesolomon) · [viterbidec](https://github.com/jayemabu-spec/viterbidec) · [lzcompress](https://github.com/jayemabu-spec/lzcompress) · [myersdiff](https://github.com/jayemabu-spec/myersdiff) · [astargrid](https://github.com/jayemabu-spec/astargrid) · [dbscan](https://github.com/jayemabu-spec/dbscan) · [houghlines](https://github.com/jayemabu-spec/houghlines) |
-| **Electronics / tooling** | [Prompt2PCB](https://github.com/jayemabu-spec/Prompt2PCB) · [CircuitLab-Edu](https://github.com/jayemabu-spec/CircuitLab-Edu) · [wattwatch-energy-monitor](https://github.com/jayemabu-spec/wattwatch-energy-monitor) · [edgevision-object-detection](https://github.com/jayemabu-spec/edgevision-object-detection) |
+| **Embedded / OS** | [PillOS-STM32F4-Discovery](https://github.com/fairooz-rubayet/PillOS-STM32F4-Discovery) · [PillOS-Pico-RP2040](https://github.com/fairooz-rubayet/PillOS-Pico-RP2040) · [PillOS-SAMD21-Zero](https://github.com/fairooz-rubayet/PillOS-SAMD21-Zero) · [PillOS-nRF52840](https://github.com/fairooz-rubayet/PillOS-nRF52840) · [PillOS-ATmega328P-Uno](https://github.com/fairooz-rubayet/PillOS-ATmega328P-Uno) · [LightOS-ESP32](https://github.com/fairooz-rubayet/LightOS-ESP32) · [embedded-linux-system-monitor](https://github.com/fairooz-rubayet/embedded-linux-system-monitor) |
+| **Networking** | [netscope-network-protocol-analyzer](https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer) |
+| **Digital comms / algorithms** | [reedesolomon](https://github.com/fairooz-rubayet/reedesolomon) · [viterbidec](https://github.com/fairooz-rubayet/viterbidec) · [lzcompress](https://github.com/fairooz-rubayet/lzcompress) · [myersdiff](https://github.com/fairooz-rubayet/myersdiff) · [astargrid](https://github.com/fairooz-rubayet/astargrid) · [dbscan](https://github.com/fairooz-rubayet/dbscan) · [houghlines](https://github.com/fairooz-rubayet/houghlines) |
+| **Electronics / tooling** | [Prompt2PCB](https://github.com/fairooz-rubayet/Prompt2PCB) · [CircuitLab-Edu](https://github.com/fairooz-rubayet/CircuitLab-Edu) · [wattwatch-energy-monitor](https://github.com/fairooz-rubayet/wattwatch-energy-monitor) · [edgevision-object-detection](https://github.com/fairooz-rubayet/edgevision-object-detection) |
 | **Custom PCB hardware** | Poultry Farm Heater Controller (ATtiny85, DHT11, relay-based heater control, KiCad) · Solar Battery Management System (custom PCB, KiCad, 3D/board design) |
-| **Security / systems tools** | [sealbox-file-encryption](https://github.com/jayemabu-spec/sealbox-file-encryption) · [authcore-totp-rbac](https://github.com/jayemabu-spec/authcore-totp-rbac) · [file-integrity-monitor](https://github.com/jayemabu-spec/file-integrity-monitor) · [sentinel-log-analyzer](https://github.com/jayemabu-spec/sentinel-log-analyzer) · [codeaudit-sast-lite](https://github.com/jayemabu-spec/codeaudit-sast-lite) · [fwguard-firewall-analyzer](https://github.com/jayemabu-spec/fwguard-firewall-analyzer) · [dnsentinel-dns-security](https://github.com/jayemabu-spec/dnsentinel-dns-security) · [forensic-timeline-analyzer](https://github.com/jayemabu-spec/forensic-timeline-analyzer) · [passguard-password-auditor](https://github.com/jayemabu-spec/passguard-password-auditor) · [vaultscrub](https://github.com/jayemabu-spec/vaultscrub) |
+| **Security / systems tools** | [sealbox-file-encryption](https://github.com/fairooz-rubayet/sealbox-file-encryption) · [authcore-totp-rbac](https://github.com/fairooz-rubayet/authcore-totp-rbac) · [file-integrity-monitor](https://github.com/fairooz-rubayet/file-integrity-monitor) · [sentinel-log-analyzer](https://github.com/fairooz-rubayet/sentinel-log-analyzer) · [codeaudit-sast-lite](https://github.com/fairooz-rubayet/codeaudit-sast-lite) · [fwguard-firewall-analyzer](https://github.com/fairooz-rubayet/fwguard-firewall-analyzer) · [dnsentinel-dns-security](https://github.com/fairooz-rubayet/dnsentinel-dns-security) · [forensic-timeline-analyzer](https://github.com/fairooz-rubayet/forensic-timeline-analyzer) · [passguard-password-auditor](https://github.com/fairooz-rubayet/passguard-password-auditor) · [vaultscrub](https://github.com/fairooz-rubayet/vaultscrub) |
 
 </details>
 
@@ -219,12 +219,12 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 
 ---
 
-## `> ping jayemabu-spec`
+## `> ping fairooz-rubayet`
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/github.com%2Fjayemabu--spec-0d1f1f?style=for-the-badge&logo=github&logoColor=E63946)](https://github.com/jayemabu-spec)
-[![Portfolio](https://img.shields.io/badge/jayemabu--spec.github.io-0d1f1f?style=for-the-badge&logo=googlechrome&logoColor=FF8C8C)](https://jayemabu-spec.github.io/)
+[![GitHub](https://img.shields.io/badge/github.com%2Ffairooz--rubayet-0d1f1f?style=for-the-badge&logo=github&logoColor=E63946)](https://github.com/fairooz-rubayet)
+[![Portfolio](https://img.shields.io/badge/fairooz--rubayet.github.io-0d1f1f?style=for-the-badge&logo=googlechrome&logoColor=FF8C8C)](https://fairooz-rubayet.github.io/)
 
 <sub><code>built with curiosity · tested where possible · limits documented</code></sub>
 
