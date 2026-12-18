@@ -140,12 +140,29 @@ def render_langs(langs):
     return "\n".join(out)
 
 
+def update_readme_snapshot():
+    readme = ROOT / "README.md"
+    if not readme.exists():
+        return False
+    text = readme.read_text(encoding="utf-8")
+    today = date.today().isoformat()
+    new_text = re.sub(r"snapshot: \d{4}-\d{2}-\d{2}", f"snapshot: {today}", text)
+    new_text = re.sub(r"GitHub API snapshot \d{4}-\d{2}-\d{2}", f"GitHub API snapshot {today}", new_text)
+    if new_text != text:
+        readme.write_text(new_text, encoding="utf-8")
+        print("readme snapshot updated:", today)
+        return True
+    print("readme snapshot unchanged")
+    return False
+
+
 def main():
     ASSETS.mkdir(parents=True, exist_ok=True)
     stats = fetch_stats()
     langs = fetch_languages()
     (ASSETS / "stats.svg").write_text(render_stats(stats), encoding="utf-8")
     (ASSETS / "top-langs.svg").write_text(render_langs(langs), encoding="utf-8")
+    update_readme_snapshot()
     print("stats:", stats)
     print("top languages:", langs)
 
