@@ -86,15 +86,15 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 </div>
 
 <div align="center">
-  <img height="196" src="assets/stats.svg" alt="GitHub stats for fairooz-rubayet" />
-  <img height="196" src="assets/top-langs.svg" alt="Top languages for fairooz-rubayet" />
+  <img height="165" src="assets/stats.svg" alt="GitHub stats for fairooz-rubayet" />
+  <img height="165" src="assets/top-langs.svg" alt="Top languages for fairooz-rubayet" />
 </div>
 
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=fairooz-rubayet&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for fairooz-rubayet" />
 </div>
 
-<sub>Stats/language cards above are auto-updated daily by <code>.github/workflows/stats.yml</code> (script: <code>scripts/update_stats.py</code>). The table is a manual snapshot; streak card is third-party.</sub>
+<sub>Stats/language cards are auto-updated by <code>.github/workflows/stats.yml</code>; the table is a manual GitHub API snapshot and the streak card is third-party.</sub>
 
 ---
 
