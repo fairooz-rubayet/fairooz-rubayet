@@ -4,10 +4,10 @@
 <text x="24" y="36" font-family="monospace" font-size="17" fill="#22d3ee">fairooz-rubayet · GitHub stats</text>
 <rect x="24" y="61" width="9" height="9" fill="#ff2a95"/>
 <text x="44" y="72" font-family="monospace" font-size="14" fill="#cfe8ff">Total stars</text>
-<text x="456" y="72" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">0</text>
+<text x="456" y="72" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">2</text>
 <rect x="24" y="87" width="9" height="9" fill="#ff2a95"/>
 <text x="44" y="98" font-family="monospace" font-size="14" fill="#cfe8ff">Commits in 2026</text>
-<text x="456" y="98" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">141</text>
+<text x="456" y="98" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">142</text>
 <rect x="24" y="113" width="9" height="9" fill="#ff2a95"/>
 <text x="44" y="124" font-family="monospace" font-size="14" fill="#cfe8ff">Pull requests</text>
 <text x="456" y="124" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">1</text>
@@ -16,5 +16,5 @@
 <text x="456" y="150" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">0</text>
 <rect x="24" y="165" width="9" height="9" fill="#ff2a95"/>
 <text x="44" y="176" font-family="monospace" font-size="14" fill="#cfe8ff">Followers</text>
-<text x="456" y="176" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">0</text>
+<text x="456" y="176" text-anchor="end" font-family="monospace" font-size="15" font-weight="bold" fill="#ffd166">1</text>
 </svg>
