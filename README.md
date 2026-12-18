@@ -12,7 +12,7 @@
 [![Profile](https://img.shields.io/badge/GitHub-fairooz--rubayet-0d1f1f?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/fairooz-rubayet)
 [![Portfolio](https://img.shields.io/badge/Portfolio-fairooz--rubayet.github.io-0d1f1f?style=flat-square&logo=googlechrome&logoColor=FF8C8C&labelColor=0d0d0d)](https://fairooz-rubayet.github.io/)
 [![PillOS](https://img.shields.io/badge/PillOS-ecosystem_hub-0d0d0d?style=flat-square&logo=github&logoColor=E63946&labelColor=0d0d0d)](https://github.com/fairooz-rubayet/PillOS-Hub)
-[![Public Repos](https://img.shields.io/badge/public_repos-34-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/fairooz-rubayet?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/public_repos-77-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/fairooz-rubayet?tab=repositories)
 [![Focus](https://img.shields.io/badge/focus-embedded_%7C_electronics_%7C_networking-0d1f1f?style=flat-square&labelColor=0d0d0d&color=2a0f0f)](https://github.com/fairooz-rubayet)
 
 </div>
@@ -69,19 +69,19 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 
 ## `> monitor --stats`
 
-> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-17). Forked repositories: none. No metrics are invented.
+> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-18). Forked repositories: none. No metrics are invented.
 
 <div align="center">
 
 | `METRIC` | `VALUE` | `NOTES` |
 |:---|---:|:---|
-| Public repositories | **34** | public, non-fork |
-| Original (non-fork) | **34** | 0 forks in portfolio |
+| Public repositories | **77** | public, non-fork |
+| Original (non-fork) | **77** | 0 forks in portfolio |
 | Total stars (original) | **0** | across public original repos |
 | Total forks (original) | **0** | across public original repos |
-| Languages (tracked bytes) | **14** | C, Python, TypeScript, C++, JS, CSS, HTML, Assembly, Makefile, PowerShell, Linker Script, CMake, Shell, Batchfile |
-| Repos with tests detected | **29 / 34** | repository tree inspection (test files/dirs) |
-| Repos with CI workflows | **24 / 34** | `.github/workflows` present |
+| Languages (tracked bytes) | **15** | C, Python, TypeScript, C++, JS, CSS, HTML, Assembly, Makefile, PowerShell, Linker Script, CMake, Shell, Batchfile, Java |
+| Repos with tests detected | **69 / 77** | repository tree inspection (test files/dirs) |
+| Repos with CI workflows | **64 / 77** | `.github/workflows` present |
 
 </div>
 
@@ -232,6 +232,6 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 
 <!--
   README redesigned (Neo-Retro Engineering). 
-  Stats source: GitHub API snapshot 2026-12-17 (public repos only, forks excluded).
+  Stats source: GitHub API snapshot 2026-12-18 (public repos only, forks excluded).
   No fake projects, no invented metrics, no simulated-hardware claims.
 -->
