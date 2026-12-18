@@ -69,7 +69,7 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 
 ## `> monitor --stats`
 
-> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-18). Forked repositories: none. No metrics are invented.
+> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-17). Forked repositories: none. No metrics are invented.
 
 <div align="center">
 
@@ -86,15 +86,15 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 </div>
 
 <div align="center">
-  <img height="196" src="assets/stats.svg" alt="GitHub stats for fairooz-rubayet" />
-  <img height="196" src="assets/top-langs.svg" alt="Top languages for fairooz-rubayet" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairooz-rubayet&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946" alt="GitHub stats for fairooz-rubayet" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairooz-rubayet&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8" alt="Top languages for fairooz-rubayet" />
 </div>
 
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=fairooz-rubayet&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub contribution streak for fairooz-rubayet" />
 </div>
 
-<sub>Stats/language cards above are auto-updated daily by <code>.github/workflows/stats.yml</code> (script: <code>scripts/update_stats.py</code>). The table is a manual snapshot; streak card is third-party.</sub>
+<sub>Dynamic cards are provided by third-party GitHub-readme services; counts in the table above are the source-of-truth snapshot calculated from the GitHub API.</sub>
 
 ---
 
@@ -232,6 +232,6 @@ Viterbi decoder implementations: HMM sequence decoding and convolutional-code de
 
 <!--
   README redesigned (Neo-Retro Engineering). 
-  Stats source: GitHub API snapshot 2026-12-18 (public repos only, forks excluded).
+  Stats source: GitHub API snapshot 2026-12-17 (public repos only, forks excluded).
   No fake projects, no invented metrics, no simulated-hardware claims.
 -->
