@@ -117,11 +117,11 @@ Interactive 3D electronics laboratory: draggable 3D components, terminal-based w
 <td width="50%" valign="top">
 
 ### [PillOS](https://github.com/fairooz-rubayet/PillOS)
-`C` `ARM Cortex-M3` `ASM` `bare-metal`
+`C` `bare-metal` `Cortex-M` `AVR` `RTOS`
 
-Tiny preemptive OS for the STM32F103 Blue Pill: round-robin kernel, SysTick/PendSV context switching, UART shell (line editing, tab completion, history), LED heartbeat, optional SSD1306 OLED dashboard. No vendor SDK. Part of a 6-port family (STM32F4, RP2040, SAMD21, nRF52840, ATmega328P).
+Unified bare-metal OS family: 6 preemptive MCU ports (STM32F103/F407, RP2040, SAMD21, nRF52840, ATmega328P) plus PillOS Portable (cooperative HAL core). Round-robin kernel, context switching, UART shell, drivers. Central monorepo with per-port builds/tests and live docs site.
 
-`status: public` · `tests: yes (host)` · `family: 6 boards` · [ecosystem hub](https://github.com/fairooz-rubayet/PillOS-Hub)
+`status: public` | `tests: yes (host/CI)` | `family: 6 preemptive + Portable` | [live site](https://fairooz-rubayet.github.io/PillOS/)
 
 </td>
 </tr>
