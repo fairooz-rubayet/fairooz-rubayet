@@ -1,4 +1,5 @@
-"""Regenerate the profile stats cards (assets/stats.svg, assets/top-langs.svg).
+"""Regenerate the profile stats cards (assets/stats.svg, assets/top-langs.svg)
+and update the README `monitor --stats` table (design/rendering unchanged).
 
 Queries the GitHub API (GraphQL for contributions/stars/PRs/issues,
 REST for followers and per-repo languages) and renders two SVG cards
@@ -8,7 +9,9 @@ GITHUB_TOKEN.
 """
 import json
 import os
+import re
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -140,6 +143,120 @@ def render_langs(langs):
     return "\n".join(out)
 
 
+def _has_tests(paths):
+    seg_re = re.compile(r"(^|[^a-z0-9])(tests?|spec|__tests__|testing)([^a-z0-9]|$)", re.I)
+    for p in paths:
+        for part in p.split("/"):
+            low = part.lower()
+            if low in ("test", "tests", "spec", "__tests__", "testing"):
+                return True
+            if low.startswith("test_") or low.startswith("test.") or "_test" in low or "test_" in low:
+                return True
+            if re.search(r"Test(s|Case)?\.", part) or part.endswith("Test.java") or part.endswith("Tests.java"):
+                return True
+            if seg_re.search(part):
+                return True
+    return False
+
+
+def fetch_monitor_stats():
+    """Snapshot metrics for the README `monitor --stats` table.
+
+    Public, non-fork repos of GH_USER via the REST API: repo/star/fork
+    totals, per-repo language bytes, and tree inspection for test
+    files/dirs and .github/workflows. Same methodology as the manual
+    snapshot; no metrics are invented.
+    """
+    repos = []
+    page = 1
+    while True:
+        batch = api(f"/users/{USER}/repos?type=owner&per_page=100&page={page}")
+        if not batch:
+            break
+        repos.extend(batch)
+        if len(batch) < 100:
+            break
+        page += 1
+    public = [r for r in repos if r.get("visibility", "public") == "public"]
+    original = [r for r in public if not r.get("fork")]
+
+    def process(repo):
+        full = repo["full_name"]
+        branch = repo.get("default_branch") or "main"
+        try:
+            langs = api("/repos/" + urllib.parse.quote(full) + "/languages") or {}
+        except Exception:
+            langs = {}
+        try:
+            tree = api(f"/repos/{full}/git/trees/{branch}?recursive=1")
+            paths = [t["path"] for t in tree.get("tree", [])]
+        except Exception:
+            paths = []
+        return langs, paths
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        results = list(ex.map(process, original))
+
+    lang_bytes = {}
+    tests = 0
+    ci = 0
+    for langs, paths in results:
+        for name, size in langs.items():
+            lang_bytes[name] = lang_bytes.get(name, 0) + size
+        if _has_tests(paths):
+            tests += 1
+        if any(p.startswith(".github/workflows/") for p in paths):
+            ci += 1
+    ranked = sorted(lang_bytes.items(), key=lambda kv: (-kv[1], kv[0]))
+    return {
+        "public": len(public),
+        "original": len(original),
+        "forks": len(public) - len(original),
+        "stars": sum(r.get("stargazers_count", 0) for r in original),
+        "forks_received": sum(r.get("forks_count", 0) for r in original),
+        "languages": [name for name, _ in ranked],
+        "tests": tests,
+        "ci": ci,
+    }
+
+
+def update_readme_monitor(m):
+    """Rewrite snapshot date + monitor table values in README.md in place."""
+    path = ROOT / "README.md"
+    text = path.read_text(encoding="utf-8")
+    text, n = re.subn(
+        r"\(snapshot: \d{4}-\d{2}-\d{2}\)",
+        f"(snapshot: {date.today().isoformat()})",
+        text,
+        count=1,
+    )
+    assert n == 1, "snapshot line not found in README.md"
+
+    def sub(pattern, repl):
+        nonlocal text
+        text, n = re.subn(pattern, repl, text, count=1)
+        assert n == 1, f"monitor row not found: {pattern}"
+
+    sub(r"(\| Public repositories \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['public']}\g<2>")
+    sub(r"(\| Original \(non-fork\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['original']}\g<2>")
+    sub(r"(\| Total stars \(original\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['stars']}\g<2>")
+    sub(r"(\| Total forks \(original\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['forks_received']}\g<2>")
+    langs = ", ".join(m["languages"])
+    sub(
+        r"\| Languages \(tracked bytes\) \| \*\*\d+\*\* \| .*? \|",
+        f"| Languages (tracked bytes) | **{len(m['languages'])}** | {langs} |",
+    )
+    sub(
+        r"(\| Repos with tests detected \| \*\*)\d+ / \d+(\*\* \|)",
+        rf"\g<1>{m['tests']} / {m['original']}\g<2>",
+    )
+    sub(
+        r"(\| Repos with CI workflows \| \*\*)\d+ / \d+(\*\* \|)",
+        rf"\g<1>{m['ci']} / {m['original']}\g<2>",
+    )
+    path.write_text(text, encoding="utf-8")
+
+
 def main():
     ASSETS.mkdir(parents=True, exist_ok=True)
     stats = fetch_stats()
@@ -148,6 +265,9 @@ def main():
     (ASSETS / "top-langs.svg").write_text(render_langs(langs), encoding="utf-8")
     print("stats:", stats)
     print("top languages:", langs)
+    monitor = fetch_monitor_stats()
+    update_readme_monitor(monitor)
+    print("monitor:", monitor)
 
 
 if __name__ == "__main__":
