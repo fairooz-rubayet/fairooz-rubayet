@@ -119,9 +119,11 @@ Interactive 3D electronics laboratory: draggable 3D components, terminal-based w
 ### [PillOS](https://github.com/fairooz-rubayet/PillOS)
 `C` `bare-metal` `Cortex-M` `AVR` `RTOS`
 
-Unified bare-metal OS family: 6 preemptive MCU ports (STM32F103/F407, RP2040, SAMD21, nRF52840, ATmega328P) plus PillOS Portable (cooperative HAL core). Round-robin kernel, context switching, UART shell, drivers. Central monorepo with per-port builds/tests and live docs site.
+<a href="https://fairooz-rubayet.github.io/PillOS/"><img src="https://raw.githubusercontent.com/fairooz-rubayet/PillOS/main/assets/logo/pillos-logo.svg" alt="PillOS logo" width="280"></a>
 
-`status: public` | `tests: yes (host/CI)` | `family: 6 preemptive + Portable` | [live site](https://fairooz-rubayet.github.io/PillOS/)
+Unified bare-metal OS family: 6 preemptive MCU ports (STM32F103/F407, RP2040, SAMD21, nRF52840, ATmega328P) plus PillOS Portable (cooperative HAL core, 290 MCU ports / 291 PlatformIO envs in-tree). Round-robin kernel, context switching, UART shell, drivers. Central monorepo with per-port builds/tests and live docs site.
+
+`status: public` | `tests: yes (host/CI)` | `family: 6 preemptive + Portable` | [Explore PillOS →](https://fairooz-rubayet.github.io/PillOS/)
 
 </td>
 </tr>
