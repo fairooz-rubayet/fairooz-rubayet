@@ -69,19 +69,19 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 
 ## `> monitor --stats`
 
-> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-18). Forked repositories: none. No metrics are invented.
+> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-19). Forked repositories: none. No metrics are invented.
 
 <div align="center">
 
 | `METRIC` | `VALUE` | `NOTES` |
 |:---|---:|:---|
-| Public repositories | **77** | public, non-fork |
-| Original (non-fork) | **77** | 0 forks in portfolio |
-| Total stars (original) | **0** | across public original repos |
-| Total forks (original) | **0** | across public original repos |
-| Languages (tracked bytes) | **15** | C, Python, TypeScript, C++, JS, CSS, HTML, Assembly, Makefile, PowerShell, Linker Script, CMake, Shell, Batchfile, Java |
-| Repos with tests detected | **69 / 77** | repository tree inspection (test files/dirs) |
-| Repos with CI workflows | **64 / 77** | `.github/workflows` present |
+| Public repositories | **80** | public, non-fork |
+| Original (non-fork) | **80** | 0 forks in portfolio |
+| Total stars (original) | **2** | across public original repos |
+| Total forks (original) | **2** | across public original repos |
+| Languages (tracked bytes) | **16** | C, Python, TypeScript, JavaScript, CSS, HTML, Java, C++, Assembly, Makefile, Rust, PowerShell, Linker Script, CMake, Shell, Batchfile |
+| Repos with tests detected | **71 / 80** | repository tree inspection (test files/dirs) |
+| Repos with CI workflows | **69 / 80** | `.github/workflows` present |
 
 </div>
 
