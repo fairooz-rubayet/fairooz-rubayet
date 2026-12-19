@@ -254,6 +254,32 @@ def update_readme_monitor(m):
         r"(\| Repos with CI workflows \| \*\*)\d+ / \d+(\*\* \|)",
         rf"\g<1>{m['ci']} / {m['original']}\g<2>",
     )
+    # Cache-bust the live infographic cards below the table so GitHub's
+    # camo image proxy re-fetches fresh stats (design params untouched):
+    # vercel cards get cache_seconds=3600, all three get v=<today>,
+    # which changes the URL daily and busts camo's cache.
+    datestamp = date.today().strftime("%Y%m%d")
+
+    def _bust(m):
+        src = m.group(1)
+        base, _, query = src.partition("?")
+        pairs = [
+            (k, v)
+            for k, v in urllib.parse.parse_qsl(query, keep_blank_values=True)
+            if k not in ("v", "cache_seconds")
+        ]
+        if "github-readme-stats.vercel.app" in base:
+            pairs.append(("cache_seconds", "3600"))
+        pairs.append(("v", datestamp))
+        return 'src="' + base + "?" + urllib.parse.urlencode(pairs) + '"'
+
+    text, n = re.subn(
+        r'src="((?:https://github-readme-stats\.vercel\.app|https://streak-stats\.demolab\.com)[^"]*)"',
+        _bust,
+        text,
+    )
+    assert n == 3, f"expected 3 dynamic cards, found {n} busted"
+
     path.write_text(text, encoding="utf-8")
 
 
