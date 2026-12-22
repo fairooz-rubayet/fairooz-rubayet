@@ -69,29 +69,29 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 
 ## `> monitor --stats`
 
-> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-21). Forked repositories: none. No metrics are invented.
+> Statistics computed from public GitHub repositories via GitHub API (snapshot: 2026-12-22). Forked repositories: none. No metrics are invented.
 
 <div align="center">
 
 | `METRIC` | `VALUE` | `NOTES` |
 |:---|---:|:---|
-| Public repositories | **80** | public, non-fork |
-| Original (non-fork) | **80** | 0 forks in portfolio |
+| Public repositories | **81** | public, non-fork |
+| Original (non-fork) | **81** | 0 forks in portfolio |
 | Total stars (original) | **2** | across public original repos |
 | Total forks (original) | **2** | across public original repos |
-| Languages (tracked bytes) | **16** | C, Python, TypeScript, JavaScript, CSS, HTML, Java, C++, Assembly, Makefile, Rust, PowerShell, Linker Script, CMake, Shell, Batchfile |
-| Repos with tests detected | **71 / 80** | repository tree inspection (test files/dirs) |
-| Repos with CI workflows | **69 / 80** | `.github/workflows` present |
+| Languages (tracked bytes) | **16** | C, JavaScript, Python, TypeScript, CSS, HTML, Java, C++, PowerShell, Assembly, Makefile, Rust, Linker Script, CMake, Shell, Batchfile |
+| Repos with tests detected | **72 / 81** | repository tree inspection (test files/dirs) |
+| Repos with CI workflows | **69 / 81** | `.github/workflows` present |
 
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairooz-rubayet&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946&cache_seconds=3600&v=20261221" alt="GitHub stats for fairooz-rubayet" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairooz-rubayet&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8&cache_seconds=3600&v=20261221" alt="Top languages for fairooz-rubayet" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairooz-rubayet&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946&cache_seconds=3600&v=20261222" alt="GitHub stats for fairooz-rubayet" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairooz-rubayet&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8&cache_seconds=3600&v=20261222" alt="Top languages for fairooz-rubayet" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=fairooz-rubayet&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&v=20261221" alt="GitHub contribution streak for fairooz-rubayet" />
+  <img height="165" src="https://streak-stats.demolab.com?user=fairooz-rubayet&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&v=20261222" alt="GitHub contribution streak for fairooz-rubayet" />
 </div>
 
 <sub>Dynamic cards are provided by third-party GitHub-readme services; counts in the table above are the source-of-truth snapshot calculated from the GitHub API.</sub>
