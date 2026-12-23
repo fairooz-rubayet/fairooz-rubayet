@@ -162,6 +162,7 @@ KiCad design for an ESP32-C3 + DRV8833 agricultural tank/pump controller: schema
 
 The remaining public repositories contain a larger body of focused work in the same areas — algorithms implemented from scratch, educational OS kernels, security utilities, signal processing, and small tested CLI tools in Python and Java.
 
+- Network/security collection: [network-projects](https://github.com/fairooz-rubayet/network-projects)
 - Algorithms/tools collection: [algorithms-from-scratch](https://github.com/fairooz-rubayet/algorithms-from-scratch) · [student-projects](https://github.com/fairooz-rubayet/student-projects)
 - Portfolio: [fairooz-rubayet.github.io](https://fairooz-rubayet.github.io/)
 - PillOS docs: [fairooz-rubayet.github.io/PillOS](https://fairooz-rubayet.github.io/PillOS/)
@@ -211,3 +212,4 @@ The remaining public repositories contain a larger body of focused work in the s
 <sub><code>built with curiosity · tested where possible · limits documented</code></sub>
 
 </div>
+
