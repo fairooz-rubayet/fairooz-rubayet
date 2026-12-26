@@ -71,8 +71,8 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 ## `> monitor --stats`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairooz-rubayet&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946&cache_seconds=3600&v=20261223" alt="GitHub stats for fairooz-rubayet" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairooz-rubayet&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8&cache_seconds=3600&v=20261223" alt="Top languages for fairooz-rubayet" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=fairooz-rubayet&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E63946&icon_color=D4A574&text_color=c9d1d9&ring_color=E63946&cache_seconds=3600&v=20261223" alt="GitHub stats for fairooz-rubayet" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=fairooz-rubayet&layout=compact&hide_border=true&bg_color=0d1117&title_color=E63946&text_color=c9d1d9&langs_count=8&cache_seconds=3600&v=20261223" alt="Top languages for fairooz-rubayet" />
 </div>
 
 <div align="center">
