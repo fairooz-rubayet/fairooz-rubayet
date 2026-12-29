@@ -221,7 +221,11 @@ def fetch_monitor_stats():
 
 
 def update_readme_monitor(m):
-    """Rewrite snapshot date + monitor table values in README.md in place."""
+    """Rewrite snapshot date + monitor table values in README.md in place.
+
+    Tolerant of README layout changes: missing snapshot/table rows are skipped
+    so the workflow still refreshes the dynamic cards instead of failing.
+    """
     path = ROOT / "README.md"
     text = path.read_text(encoding="utf-8")
     text, n = re.subn(
@@ -230,29 +234,34 @@ def update_readme_monitor(m):
         text,
         count=1,
     )
-    assert n == 1, "snapshot line not found in README.md"
+    if n != 1:
+        print("note: snapshot line not found in README.md (skipping)")
 
-    def sub(pattern, repl):
+    def sub(pattern, repl, label):
         nonlocal text
         text, n = re.subn(pattern, repl, text, count=1)
-        assert n == 1, f"monitor row not found: {pattern}"
+        if n != 1:
+            print(f"note: monitor row not found, skipping: {label}")
 
-    sub(r"(\| Public repositories \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['public']}\g<2>")
-    sub(r"(\| Original \(non-fork\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['original']}\g<2>")
-    sub(r"(\| Total stars \(original\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['stars']}\g<2>")
-    sub(r"(\| Total forks \(original\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['forks_received']}\g<2>")
+    sub(r"(\| Public repositories \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['public']}\g<2>", "Public repositories")
+    sub(r"(\| Original \(non-fork\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['original']}\g<2>", "Original (non-fork)")
+    sub(r"(\| Total stars \(original\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['stars']}\g<2>", "Total stars (original)")
+    sub(r"(\| Total forks \(original\) \| \*\*)\d+(\*\* \|)", rf"\g<1>{m['forks_received']}\g<2>", "Total forks (original)")
     langs = ", ".join(m["languages"])
     sub(
         r"\| Languages \(tracked bytes\) \| \*\*\d+\*\* \| .*? \|",
         f"| Languages (tracked bytes) | **{len(m['languages'])}** | {langs} |",
+        "Languages (tracked bytes)",
     )
     sub(
         r"(\| Repos with tests detected \| \*\*)\d+ / \d+(\*\* \|)",
         rf"\g<1>{m['tests']} / {m['original']}\g<2>",
+        "Repos with tests detected",
     )
     sub(
         r"(\| Repos with CI workflows \| \*\*)\d+ / \d+(\*\* \|)",
         rf"\g<1>{m['ci']} / {m['original']}\g<2>",
+        "Repos with CI workflows",
     )
     # Cache-bust the live infographic cards below the table so GitHub's
     # camo image proxy re-fetches fresh stats (design params untouched):
@@ -260,8 +269,8 @@ def update_readme_monitor(m):
     # which changes the URL daily and busts camo's cache.
     datestamp = date.today().strftime("%Y%m%d")
 
-    def _bust(m):
-        src = m.group(1)
+    def _bust(match):
+        src = match.group(1)
         base, _, query = src.partition("?")
         pairs = [
             (k, v)
@@ -278,7 +287,10 @@ def update_readme_monitor(m):
         _bust,
         text,
     )
-    assert n == 3, f"expected 3 dynamic cards, found {n} busted"
+    if n == 0:
+        print("note: no dynamic cards found to cache-bust (skipping)")
+    else:
+        print(f"cache-busted {n} dynamic card(s)")
 
     path.write_text(text, encoding="utf-8")
 
