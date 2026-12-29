@@ -14,11 +14,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-stats-cards
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -37,7 +43,15 @@ jobs:
           git add assets/stats.svg assets/top-langs.svg README.md
           if git diff --cached --quiet; then
             echo "stats cards unchanged"
-          else
-            git commit -m "chore: auto-update GitHub stats cards and monitor --stats"
-            git push
+            exit 0
           fi
+          git commit -m "chore: auto-update GitHub stats cards and monitor --stats"
+          # Rebase onto latest main to avoid non-fast-forward races.
+          git fetch origin main
+          git rebase origin/main || { git rebase --abort; echo "Rebase conflict; skipping push."; exit 0; }
+          # If rebase dropped our commit as empty (identical change already landed), skip.
+          if git diff --quiet origin/main..HEAD; then
+            echo "No net changes after rebase; nothing to push."
+            exit 0
+          fi
+          git push origin HEAD:main
