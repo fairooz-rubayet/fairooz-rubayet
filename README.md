@@ -76,7 +76,7 @@ Implementations of coding-theory, compression, clustering, pathfinding, diff, an
 </div>
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=fairooz-rubayet&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&v=20261229" alt="GitHub contribution streak for fairooz-rubayet" />
+  <img height="165" src="https://streak-stats.demolab.com?user=fairooz-rubayet&hide_border=true&background=0D1117&ring=E63946&fire=FF8C8C&currStreakLabel=E63946&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&v=20261230" alt="GitHub contribution streak for fairooz-rubayet" />
 </div>
 
 <sub>Dynamic cards are provided by third-party GitHub-readme services; see repositories for source-of-truth project details.</sub>
